@@ -1,70 +1,84 @@
 
-<!-- ━━━━━━━━━━━━━━━━━━━ HEADER ━━━━━━━━━━━━━━━━━━━ -->
+<!-- ═══════════════════ HEADER ═══════════════════ -->
 
 <div align="center">
-
-<img src="./assets/sakura.svg" width="100%" alt="Aayush Pandey — Sakura in Latent Space"/>
-
-<br><br>
-
-<sub>ARTIFICIAL INTELLIGENCE &nbsp; / &nbsp; MACHINE LEARNING &nbsp; / &nbsp; GENERATIVE AI</sub>
-
-### Exploring intelligence. Engineering possibilities.
-
-Computer Science undergraduate interested in the intersection of<br>
-mathematics, computation and artificial intelligence.
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-AayushPandey2-171717?style=flat-square&logo=github&logoColor=white)](https://github.com/AayushPandey2)
-![Visitors](https://komarev.com/ghpvc/?username=AayushPandey2&color=171717&style=flat-square&label=Visitors)
-
+  <img src="./assets/sakura.svg" width="100%" alt="Aayush Pandey — Sakura in Latent Space"/>
 </div>
 
-<br>
+<h3 align="center">Understanding Intelligence. Engineering Possibilities.</h3>
 
-<!-- ━━━━━━━━━━━━━━━━━━━ TECH STACK ━━━━━━━━━━━━━━━━━━━ -->
+<p align="center">
+Computer Science undergraduate exploring the intersection of mathematics,<br>
+computation and artificial intelligence.
+</p>
 
-## 01 / Tech Stack
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Programming** | <img src="https://skillicons.dev/icons?i=python,c,cpp&theme=dark" height="38" alt="Python, C, C++"/> |
-| **ML & Deep Learning** | <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="38" alt="PyTorch"/> |
-| **Data & Computing** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="34" alt="NumPy" title="NumPy"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="34" alt="Pandas" title="Pandas"/> &nbsp; <img src="https://cdn.simpleicons.org/scipy/8CAAE6" height="34" alt="SciPy" title="SciPy"/> |
-| **Visualization** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="34" alt="Matplotlib" title="Matplotlib"/> &nbsp; <img src="https://seaborn.pydata.org/_static/logo-mark-lightbg.svg" height="34" alt="Seaborn" title="Seaborn"/> |
-| **Development** | <img src="https://skillicons.dev/icons?i=git,github,html&theme=dark" height="38" alt="Git, GitHub, HTML"/> |
+## `01` — About Me
 
-<br>
+I'm an AI, ML and Generative AI enthusiast with a curiosity for understanding how intelligent systems work beyond their abstractions.
 
-<!-- ━━━━━━━━━━━━━━━━━━━ PROJECTS ━━━━━━━━━━━━━━━━━━━ -->
+My approach to learning revolves around understanding mathematical foundations, implementing algorithms, experimenting with architectures and transforming ideas into practical applications.
 
-## 02 / Selected Works
+- **Currently learning:** Machine Learning, Deep Learning and their mathematical foundations.
+- **Building:** AI-powered applications, agent skills and open-source tools.
+- **Exploring:** Language models, neural architectures and intelligent systems.
+- **Development environment:** Arch Linux.
 
-<sub>Ideas, experiments and open-source engineering.</sub>
+> *The objective is not merely to use intelligence, but to understand and engineer it.*
 
-<br><br>
+<!-- ═══════════════════ TECH STACK ═══════════════════ -->
+
+## `02` — Tech Stack
+
+<table>
+<tr>
+<td><b>Programming</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,c,cpp&theme=dark" height="36" alt="Python, C, C++"/></td>
+</tr>
+<tr>
+<td><b>Machine Learning</b></td>
+<td><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="36" alt="PyTorch"/></td>
+</tr>
+<tr>
+<td><b>Scientific Computing & Data</b></td>
+<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="36" alt="NumPy" title="NumPy"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="36" alt="Pandas" title="Pandas"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scipy/scipy-original.svg" height="36" alt="SciPy" title="SciPy"/></td>
+</tr>
+<tr>
+<td><b>Data Visualization</b></td>
+<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="36" alt="Matplotlib" title="Matplotlib"/> &nbsp; <img src="https://seaborn.pydata.org/_static/logo-mark-lightbg.svg" height="36" alt="Seaborn" title="Seaborn"/></td>
+</tr>
+<tr>
+<td><b>Development & Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,html&theme=dark" height="36" alt="Git, GitHub, HTML"/></td>
+</tr>
+</table>
+
+<!-- ═══════════════════ PROJECTS ═══════════════════ -->
+
+## `03` — Selected Works
+
+*Turning curiosity into code, and ideas into applications.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<sub>01 — KNOWLEDGE ENGINEERING</sub>
+<sub>01 / KNOWLEDGE ENGINEERING</sub>
 
 <h3>
-<img src="https://api.iconify.design/octicon/repo-24.svg?color=%23888888" width="20" alt="Repository"/>
-&nbsp;
-<a href="https://github.com/AayushPandey2/notes-skill">Scriptorium</a>
+<img src="https://api.iconify.design/octicon/repo-24.svg?color=%23999999" width="19" alt="Repository"/>
+&nbsp; <a href="https://github.com/AayushPandey2/notes-skill">Scriptorium</a>
 </h3>
 
-An intelligent note-making agent that transforms complex information into structured, comprehensive learning material.
+An intelligent note-making agent that transforms complex information into structured, comprehensive and interconnected learning material.
 
-`AI Agents` `Obsidian` `Knowledge`
+<code>AI Agents</code> <code>Obsidian</code>
 
-<br>
-
-![Stars](https://img.shields.io/github/stars/AayushPandey2/notes-skill?style=flat-square&color=171717&labelColor=303030)
-![Forks](https://img.shields.io/github/forks/AayushPandey2/notes-skill?style=flat-square&color=171717&labelColor=303030)
+<p>
+<img src="https://img.shields.io/github/stars/AayushPandey2/notes-skill?style=flat-square&color=171717&labelColor=303030" alt="Stars"/>
+<img src="https://img.shields.io/github/forks/AayushPandey2/notes-skill?style=flat-square&color=171717&labelColor=303030" alt="Forks"/>
+</p>
 
 <a href="https://github.com/AayushPandey2/notes-skill">
 <img src="https://img.shields.io/badge/View_Repository-171717?style=flat-square&logo=github&logoColor=white" alt="View Scriptorium"/>
@@ -73,22 +87,21 @@ An intelligent note-making agent that transforms complex information into struct
 </td>
 <td width="50%" valign="top">
 
-<sub>02 — INTELLIGENT EDUCATION</sub>
+<sub>02 / INTELLIGENT EDUCATION</sub>
 
 <h3>
-<img src="https://api.iconify.design/octicon/repo-24.svg?color=%23888888" width="20" alt="Repository"/>
-&nbsp;
-<a href="https://github.com/AayushPandey2/teachme-skill">TeachMe</a>
+<img src="https://api.iconify.design/octicon/repo-24.svg?color=%23999999" width="19" alt="Repository"/>
+&nbsp; <a href="https://github.com/AayushPandey2/teachme-skill">TeachMe</a>
 </h3>
 
-A research-driven AI learning companion focused on structured lessons, interactive teaching and deeper understanding.
+A research-driven AI learning companion that turns unfamiliar topics into structured lessons, interactive exercises and deeper understanding.
 
-`Generative AI` `AI Agents` `Education`
+<code>Generative AI</code> <code>Education</code>
 
-<br>
-
-![Stars](https://img.shields.io/github/stars/AayushPandey2/teachme-skill?style=flat-square&color=171717&labelColor=303030)
-![Forks](https://img.shields.io/github/forks/AayushPandey2/teachme-skill?style=flat-square&color=171717&labelColor=303030)
+<p>
+<img src="https://img.shields.io/github/stars/AayushPandey2/teachme-skill?style=flat-square&color=171717&labelColor=303030" alt="Stars"/>
+<img src="https://img.shields.io/github/forks/AayushPandey2/teachme-skill?style=flat-square&color=171717&labelColor=303030" alt="Forks"/>
+</p>
 
 <a href="https://github.com/AayushPandey2/teachme-skill">
 <img src="https://img.shields.io/badge/View_Repository-171717?style=flat-square&logo=github&logoColor=white" alt="View TeachMe"/>
@@ -100,22 +113,21 @@ A research-driven AI learning companion focused on structured lessons, interacti
 <tr>
 <td width="50%" valign="top">
 
-<sub>03 — INTELLIGENT SECURITY</sub>
+<sub>03 / INTELLIGENT SECURITY</sub>
 
 <h3>
-<img src="https://api.iconify.design/octicon/repo-24.svg?color=%23888888" width="20" alt="Repository"/>
-&nbsp;
-<a href="https://github.com/AayushPandey2/Veto-Switch">VetoSwitch</a>
+<img src="https://api.iconify.design/octicon/repo-24.svg?color=%23999999" width="19" alt="Repository"/>
+&nbsp; <a href="https://github.com/AayushPandey2/Veto-Switch">VetoSwitch</a>
 </h3>
 
 An intelligent security response platform for targeted vulnerability containment while preserving application availability.
 
-`AI Systems` `Cybersecurity` `Automation`
+<code>AI Systems</code> <code>Cybersecurity</code>
 
-<br>
-
-![Stars](https://img.shields.io/github/stars/AayushPandey2/Veto-Switch?style=flat-square&color=171717&labelColor=303030)
-![Forks](https://img.shields.io/github/forks/AayushPandey2/Veto-Switch?style=flat-square&color=171717&labelColor=303030)
+<p>
+<img src="https://img.shields.io/github/stars/AayushPandey2/Veto-Switch?style=flat-square&color=171717&labelColor=303030" alt="Stars"/>
+<img src="https://img.shields.io/github/forks/AayushPandey2/Veto-Switch?style=flat-square&color=171717&labelColor=303030" alt="Forks"/>
+</p>
 
 <a href="https://github.com/AayushPandey2/Veto-Switch">
 <img src="https://img.shields.io/badge/View_Repository-171717?style=flat-square&logo=github&logoColor=white" alt="View VetoSwitch"/>
@@ -124,22 +136,21 @@ An intelligent security response platform for targeted vulnerability containment
 </td>
 <td width="50%" valign="top">
 
-<sub>04 — MACHINE INTELLIGENCE</sub>
+<sub>04 / MACHINE INTELLIGENCE</sub>
 
 <h3>
-<img src="https://api.iconify.design/octicon/repo-24.svg?color=%23888888" width="20" alt="Repository"/>
-&nbsp;
-<a href="https://github.com/AayushPandey2/ML-Atlas">ML-Atlas</a>
+<img src="https://api.iconify.design/octicon/repo-24.svg?color=%23999999" width="19" alt="Repository"/>
+&nbsp; <a href="https://github.com/AayushPandey2/ML-Atlas">ML-Atlas</a>
 </h3>
 
-A collection of machine learning explorations focused on developing practical and mathematical understanding of intelligent systems.
+A machine learning collection focused on understanding algorithms, mathematical foundations and practical implementations.
 
-`Machine Learning` `Mathematics` `Python`
+<code>Machine Learning</code> <code>Python</code>
 
-<br>
-
-![Stars](https://img.shields.io/github/stars/AayushPandey2/ML-Atlas?style=flat-square&color=171717&labelColor=303030)
-![Forks](https://img.shields.io/github/forks/AayushPandey2/ML-Atlas?style=flat-square&color=171717&labelColor=303030)
+<p>
+<img src="https://img.shields.io/github/stars/AayushPandey2/ML-Atlas?style=flat-square&color=171717&labelColor=303030" alt="Stars"/>
+<img src="https://img.shields.io/github/forks/AayushPandey2/ML-Atlas?style=flat-square&color=171717&labelColor=303030" alt="Forks"/>
+</p>
 
 <a href="https://github.com/AayushPandey2/ML-Atlas">
 <img src="https://img.shields.io/badge/View_Repository-171717?style=flat-square&logo=github&logoColor=white" alt="View ML-Atlas"/>
@@ -149,55 +160,119 @@ A collection of machine learning explorations focused on developing practical an
 </tr>
 </table>
 
-<div align="right">
+<p align="right">
+<a href="https://github.com/AayushPandey2?tab=repositories">Explore all repositories ↗</a>
+</p>
 
-[Explore all repositories ↗](https://github.com/AayushPandey2?tab=repositories)
+<!-- ═══════════════════ EXPLORATION ═══════════════════ -->
 
-</div>
+## `04` — Areas of Exploration
 
-<br>
+*The disciplines, ideas and technologies that drive my curiosity.*
 
-<!-- ━━━━━━━━━━━━━━━━━━━ INTERESTS ━━━━━━━━━━━━━━━━━━━ -->
+<table>
+<tr>
+<td width="32%">
+<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23999999" width="23" alt=""/>
+&nbsp; <b>Machine Learning</b>
+</td>
+<td>
+Understanding how algorithms discover patterns, learn from data and generalize to unseen examples.
+</td>
+</tr>
 
-## 03 / Areas of Exploration
+<tr>
+<td>
+<img src="https://api.iconify.design/lucide/network.svg?color=%23999999" width="23" alt=""/>
+&nbsp; <b>Deep Learning</b>
+</td>
+<td>
+Exploring neural architectures, representation learning, optimization techniques and complex computational models.
+</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://api.iconify.design/lucide/sparkles.svg?color=%23999999" width="23" alt=""/>
+&nbsp; <b>Generative AI</b>
+</td>
+<td>
+Investigating models capable of generating text, images, code and other forms of structured content.
+</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://api.iconify.design/lucide/message-square-code.svg?color=%23999999" width="23" alt=""/>
+&nbsp; <b>Language Models</b>
+</td>
+<td>
+Understanding transformer architectures, attention mechanisms, tokenization, model training and inference.
+</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://api.iconify.design/lucide/bot.svg?color=%23999999" width="23" alt=""/>
+&nbsp; <b>Agentic AI</b>
+</td>
+<td>
+Exploring intelligent agents, tool integration, planning, memory and multi-step autonomous workflows.
+</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://api.iconify.design/lucide/sigma.svg?color=%23999999" width="23" alt=""/>
+&nbsp; <b>Applied Mathematics</b>
+</td>
+<td>
+Studying linear algebra, calculus, probability, statistics and the optimization principles underlying machine intelligence.
+</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://api.iconify.design/lucide/cpu.svg?color=%23999999" width="23" alt=""/>
+&nbsp; <b>AI Engineering</b>
+</td>
+<td>
+Exploring how intelligent models can be integrated into efficient, reliable and practical software systems.
+</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://api.iconify.design/lucide/book-open.svg?color=%23999999" width="23" alt=""/>
+&nbsp; <b>AI Research</b>
+</td>
+<td>
+Following developments in artificial intelligence, studying research papers and experimenting with emerging ideas.
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════ CONTRIBUTIONS ═══════════════════ -->
+
+## `05` — Contribution Activity
 
 <div align="center">
 
-`Machine Learning` &nbsp; `Deep Learning` &nbsp; `Generative AI`
+<a href="https://github.com/AayushPandey2">
+<img src="https://ghchart.rshah.org/777777/AayushPandey2" width="100%" alt="GitHub contribution calendar"/>
+</a>
 
-`Large Language Models` &nbsp; `AI Agents` &nbsp; `Applied Mathematics`
+<p>
+<sub>Every commit is a small step towards something greater.</sub>
+</p>
 
-</div>
-
-<br>
-
-<!-- ━━━━━━━━━━━━━━━━━━━ ACTIVITY ━━━━━━━━━━━━━━━━━━━ -->
-
-## 04 / Contribution Activity
-
-<div align="center">
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-activity-graph.vercel.app/graph?username=AayushPandey2&bg_color=0d1117&color=c9c9c9&line=ffffff&point=ffffff&area=true&area_color=454545&hide_border=true&hide_title=true"/>
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=AayushPandey2&bg_color=ffffff&color=454545&line=171717&point=171717&area=true&area_color=bdbdbd&hide_border=true&hide_title=true"
-    alt="GitHub Contribution Activity"/>
-</picture>
-
-<sub>Progress is built one commit at a time.</sub>
-
-<br><br>
-
-[View GitHub contributions ↗](https://github.com/AayushPandey2)
+<a href="https://github.com/AayushPandey2">
+<img src="https://img.shields.io/badge/View_Activity-171717?style=flat-square&logo=github&logoColor=white" alt="View GitHub activity"/>
+</a>
 
 </div>
 
-<br>
-
-<!-- ━━━━━━━━━━━━━━━━━━━ FOOTER ━━━━━━━━━━━━━━━━━━━ -->
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
 
 ---
 
@@ -205,8 +280,12 @@ A collection of machine learning explorations focused on developing practical an
 
 <sub>好奇心 &nbsp; · &nbsp; 知識 &nbsp; · &nbsp; 創造</sub>
 
-### Intelligence, in bloom.
+<h3>Intelligence, in bloom.</h3>
 
-<sub>CURIOSITY &nbsp; / &nbsp; EXPERIMENTATION &nbsp; / &nbsp; CREATION</sub>
+<sub>CURIOSITY &nbsp; / &nbsp; KNOWLEDGE &nbsp; / &nbsp; CREATION</sub>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=AayushPandey2&style=flat-square&color=171717&label=Profile+Views" alt="Profile views"/>
 
 </div>
