@@ -1,0 +1,1750 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="420"
+     viewBox="0 0 1200 420"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">Sakura in Latent Space — Aayush Pandey</title>
+  <desc id="description">
+    A moonlit Japanese landscape with cherry blossom trees,
+    mountains, a traditional pagoda, flowing water,
+    fireflies and animated sakura petals.
+  </desc>
+
+  <defs>
+
+    <!-- ==========================================
+         COLOR PALETTE & LIGHTING
+         ========================================== -->
+
+    <linearGradient id="sky" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101326"/>
+      <stop offset="30%" stop-color="#24233f"/>
+      <stop offset="65%" stop-color="#55405e"/>
+      <stop offset="100%" stop-color="#a17188"/>
+    </linearGradient>
+
+    <radialGradient id="horizon">
+      <stop stop-color="#d9a3b8" stop-opacity=".26"/>
+      <stop offset=".5" stop-color="#aa779a" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#aa779a" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="moonGlow">
+      <stop stop-color="#fff1e5" stop-opacity=".44"/>
+      <stop offset=".23" stop-color="#f4d5dd" stop-opacity=".22"/>
+      <stop offset=".55" stop-color="#dab0ce" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#dab0ce" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="moonSurface" x2="70%" y2="100%">
+      <stop stop-color="#fff7e8"/>
+      <stop offset=".6" stop-color="#ead6e5"/>
+      <stop offset="1" stop-color="#cbb1ce"/>
+    </linearGradient>
+
+    <linearGradient id="mountain" x2="0%" y2="100%">
+      <stop stop-color="#79738e"/>
+      <stop offset=".5" stop-color="#4d4666"/>
+      <stop offset="1" stop-color="#302d48"/>
+    </linearGradient>
+
+    <linearGradient id="snow" x2="20%" y2="100%">
+      <stop stop-color="#eee5f0"/>
+      <stop offset=".6" stop-color="#bcb4ce"/>
+      <stop offset="1" stop-color="#77718c"/>
+    </linearGradient>
+
+    <linearGradient id="river" x2="0%" y2="100%">
+      <stop stop-color="#60526d"/>
+      <stop offset=".3" stop-color="#3b354f"/>
+      <stop offset="1" stop-color="#181d30"/>
+    </linearGradient>
+
+    <linearGradient id="riverLight" x2="0%" y2="100%">
+      <stop stop-color="#e4b7ce" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#d5a2c3" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="wood" x2="100%" y2="70%">
+      <stop stop-color="#211b2c"/>
+      <stop offset=".45" stop-color="#483044"/>
+      <stop offset=".75" stop-color="#735165"/>
+      <stop offset="1" stop-color="#322536"/>
+    </linearGradient>
+
+    <linearGradient id="petalColor" x2="70%" y2="100%">
+      <stop stop-color="#fff1f6"/>
+      <stop offset=".4" stop-color="#f4b9d1"/>
+      <stop offset=".8" stop-color="#ce7da8"/>
+      <stop offset="1" stop-color="#a45480"/>
+    </linearGradient>
+
+    <linearGradient id="darkPetal" x2="100%" y2="100%">
+      <stop stop-color="#dfa3c0"/>
+      <stop offset="1" stop-color="#8e4c77"/>
+    </linearGradient>
+
+    <radialGradient id="lanternGlow">
+      <stop stop-color="#ffd7a3" stop-opacity=".65"/>
+      <stop offset=".4" stop-color="#ffb879" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffb879" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="mistGradient">
+      <stop stop-color="#d5aecb" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#d5aecb" stop-opacity=".16"/>
+      <stop offset=".65" stop-color="#dfbcd4" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#d5aecb" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="vignette">
+      <stop offset=".4" stop-color="#080b17" stop-opacity="0"/>
+      <stop offset="1" stop-color="#080b17" stop-opacity=".46"/>
+    </radialGradient>
+
+    <radialGradient id="textBackdrop">
+      <stop stop-color="#141222" stop-opacity=".80"/>
+      <stop offset=".55" stop-color="#141222" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#141222" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- ==========================================
+         FILTERS
+         ========================================== -->
+
+    <filter id="softBlur">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+
+    <filter id="mistBlur" x="-20%" y="-100%"
+            width="140%" height="300%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+
+    <filter id="petalBlur" x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="1.6"/>
+    </filter>
+
+    <filter id="glow" x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="textShadow" x="-20%" y="-50%"
+            width="140%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".7"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="frame">
+      <rect width="1200" height="420" rx="14"/>
+    </clipPath>
+
+    <!-- ==========================================
+         REUSABLE ARTWORK
+         ========================================== -->
+
+    <!-- Individual sakura petal -->
+
+    <g id="petal">
+
+      <path d="
+        M0 10
+        C-5 7 -12 1 -12 -6
+        C-12 -13 -6 -18 -2 -12
+        C1 -9 2 -13 5 -14
+        C11 -14 15 -7 11 0
+        C8 6 3 10 0 10Z"
+        fill="url(#petalColor)"/>
+
+      <path d="M0 9 Q-3 -1 -1 -11"
+            stroke="#b76c95"
+            stroke-width=".6"
+            fill="none"
+            opacity=".65"/>
+
+      <path d="M-2 3 Q-6 -3 -7 -7 M1 5 Q6 0 8 -6"
+            stroke="#fbe0ed"
+            stroke-width=".45"
+            fill="none"
+            opacity=".55"/>
+
+    </g>
+
+    <!-- Five-petal cherry blossom -->
+
+    <g id="flower">
+
+      <use xlink:href="#petal"
+           transform="translate(0 -5) scale(.52)"/>
+
+      <use xlink:href="#petal"
+           transform="rotate(72) translate(0 -5) scale(.52)"/>
+
+      <use xlink:href="#petal"
+           transform="rotate(144) translate(0 -5) scale(.52)"/>
+
+      <use xlink:href="#petal"
+           transform="rotate(216) translate(0 -5) scale(.52)"/>
+
+      <use xlink:href="#petal"
+           transform="rotate(288) translate(0 -5) scale(.52)"/>
+
+      <circle r="3.3" fill="#d986a8"/>
+      <circle r="1.7" fill="#ffe8b9"/>
+
+      <g fill="#fff1d6">
+        <circle cx="2" cy="-3" r=".65"/>
+        <circle cx="-3" cy="-1" r=".7"/>
+        <circle cx="-2" cy="2.5" r=".65"/>
+        <circle cx="3" cy="1.7" r=".65"/>
+      </g>
+
+    </g>
+
+    <!-- Unopened blossom bud -->
+
+    <g id="bud">
+      <path d="M0 9 Q-2 3 0 0"
+            stroke="#866278"
+            stroke-width="1.5"
+            fill="none"/>
+
+      <ellipse rx="4" ry="6.5"
+               fill="url(#darkPetal)"
+               transform="rotate(-20)"/>
+
+      <ellipse cx="-1" cy="-2" rx="1.5" ry="3.3"
+               fill="#efb4ce"
+               opacity=".55"/>
+    </g>
+
+    <!-- Large layered flower cluster -->
+
+    <g id="cluster">
+
+      <g opacity=".45" filter="url(#softBlur)">
+        <circle cx="-18" cy="-9" r="15" fill="#be799e"/>
+        <circle cx="10" cy="-18" r="18" fill="#d19ab7"/>
+        <circle cx="25" cy="5" r="14" fill="#a9658e"/>
+        <circle cx="-5" cy="19" r="16" fill="#d49ab9"/>
+      </g>
+
+      <use xlink:href="#flower"
+           transform="translate(-23 -8) rotate(17) scale(.9)"/>
+
+      <use xlink:href="#flower"
+           transform="translate(-10 -21) rotate(51) scale(.8)"/>
+
+      <use xlink:href="#flower"
+           transform="translate(8 -24) rotate(32) scale(1.1)"/>
+
+      <use xlink:href="#flower"
+           transform="translate(23 -11) rotate(12) scale(.85)"/>
+
+      <use xlink:href="#flower"
+           transform="translate(27 7) rotate(78) scale(.8)"/>
+
+      <use xlink:href="#flower"
+           transform="translate(10 17) rotate(31) scale(.95)"/>
+
+      <use xlink:href="#flower"
+           transform="translate(-9 20) rotate(53) scale(.7)"/>
+
+      <use xlink:href="#flower"
+           transform="translate(-25 10) rotate(9) scale(.85)"/>
+
+      <use xlink:href="#flower"
+           transform="translate(-7 -4) rotate(28) scale(1.15)"/>
+
+      <use xlink:href="#flower"
+           transform="translate(11 1) rotate(60) scale(.95)"/>
+
+      <use xlink:href="#bud"
+           transform="translate(-34 4) rotate(-40) scale(.7)"/>
+
+      <use xlink:href="#bud"
+           transform="translate(33 -6) rotate(45) scale(.65)"/>
+
+      <use xlink:href="#bud"
+           transform="translate(8 28) rotate(100) scale(.75)"/>
+
+    </g>
+
+    <!-- Detailed evergreen silhouette -->
+
+    <g id="pine">
+      <path d="M-2 0 H2 V-74 H-2Z" fill="#29283d"/>
+
+      <path d="
+        M0 -104
+        L-17 -73 L-7 -76
+        L-27 -45 L-13 -49
+        L-34 -18 L-10 -24
+        L-26 -5 L26 -5
+        L10 -24 L34 -18
+        L13 -49 L27 -45
+        L7 -76 L17 -73Z"
+        fill="currentColor"/>
+    </g>
+
+    <!-- Traditional Japanese lantern -->
+
+    <g id="stoneLantern">
+
+      <circle cy="-36" r="42" fill="url(#lanternGlow)">
+        <animate attributeName="opacity"
+                 values=".75;1;.8;.75"
+                 dur="6s" repeatCount="indefinite"/>
+      </circle>
+
+      <path d="M-16 0 H16 L12 -7 H-12Z"
+            fill="#514557"/>
+
+      <path d="M-6 -7 H6 V-30 H-6Z"
+            fill="#665768"/>
+
+      <path d="M-13 -29 H13 V-48 H-13Z"
+            fill="#3b3043"/>
+
+      <rect x="-8" y="-45" width="16" height="13"
+            rx="1" fill="#f4bf86"/>
+
+      <path d="M-1 -45 H1 V-32 H-1Z"
+            fill="#83604f"/>
+
+      <path d="M-18 -48 H18 L9 -59 H-9Z"
+            fill="#625062"/>
+
+      <path d="M-5 -59 H5 L0 -66Z"
+            fill="#8c7180"/>
+
+    </g>
+
+    <!-- Traditional roof component -->
+
+    <g id="roof">
+
+      <path d="
+        M-78 0
+        Q-56 -1 -44 -15
+        L-30 -26 H30 L44 -15
+        Q56 -1 78 0
+        L69 7 H-69Z"
+        fill="#201f32"/>
+
+      <path d="M-78 0 Q0 9 78 0"
+            stroke="#9a738b"
+            stroke-width="2"
+            fill="none"/>
+
+      <path d="M-44 -15 Q0 -9 44 -15"
+            stroke="#5e4d68"
+            stroke-width="1.3"
+            fill="none"/>
+
+      <path d="M-30 -26 H30"
+            stroke="#82667e"
+            stroke-width="2"/>
+
+      <g stroke="#b38a9d" stroke-width=".8" opacity=".35">
+        <path d="M-39 -17 L-55 0"/>
+        <path d="M-25 -23 L-34 3"/>
+        <path d="M-12 -24 L-15 5"/>
+        <path d="M0 -26 V5"/>
+        <path d="M12 -24 L15 5"/>
+        <path d="M25 -23 L34 3"/>
+        <path d="M39 -17 L55 0"/>
+      </g>
+
+    </g>
+
+    <!-- Natural petal flutter -->
+
+    <g id="flutter">
+
+      <g>
+        <animateTransform attributeName="transform"
+                          type="rotate"
+                          values="0;110;170;285;360"
+                          keyTimes="0;.24;.45;.8;1"
+                          dur="6s"
+                          repeatCount="indefinite"/>
+
+        <g>
+          <animateTransform attributeName="transform"
+                            type="scale"
+                            values="1 1;.25 1;1 .85;.5 1;1 1"
+                            dur="4s"
+                            repeatCount="indefinite"/>
+
+          <use xlink:href="#petal"/>
+        </g>
+      </g>
+
+    </g>
+
+    <!-- Far-away star field -->
+
+    <g id="starField" fill="#e8dcea">
+
+      <circle cx="47" cy="31" r="1"/>
+      <circle cx="98" cy="67" r=".8"/>
+      <circle cx="146" cy="18" r=".9"/>
+      <circle cx="202" cy="55" r="1.2"/>
+      <circle cx="239" cy="92" r=".65"/>
+      <circle cx="302" cy="32" r=".8"/>
+      <circle cx="349" cy="70" r="1.1"/>
+      <circle cx="392" cy="14" r=".8"/>
+      <circle cx="432" cy="99" r=".65"/>
+      <circle cx="485" cy="44" r="1.1"/>
+      <circle cx="539" cy="19" r=".7"/>
+      <circle cx="592" cy="72" r="1"/>
+      <circle cx="643" cy="37" r=".8"/>
+      <circle cx="699" cy="9" r=".7"/>
+      <circle cx="755" cy="54" r="1.1"/>
+      <circle cx="807" cy="22" r=".7"/>
+      <circle cx="858" cy="93" r="1"/>
+      <circle cx="920" cy="16" r=".8"/>
+      <circle cx="1017" cy="82" r=".7"/>
+      <circle cx="1062" cy="40" r="1"/>
+      <circle cx="1120" cy="14" r="1.1"/>
+      <circle cx="1170" cy="74" r=".8"/>
+
+    </g>
+
+    <style>
+      text {
+        font-family: "Helvetica Neue", "Segoe UI",
+                     Arial, sans-serif;
+      }
+      .fine-line {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+
+  </defs>
+
+  <!-- ============================================
+       SCENE
+       ============================================ -->
+
+  <g clip-path="url(#frame)">
+
+    <!-- ==========================================
+         LAYER 01 — NIGHT SKY
+         ========================================== -->
+
+    <rect width="1200" height="420" fill="url(#sky)"/>
+
+    <ellipse cx="670" cy="215" rx="630" ry="250"
+             fill="url(#horizon)"/>
+
+    <use xlink:href="#starField" opacity=".65"/>
+
+    <!-- Independently twinkling stars -->
+
+    <g fill="#fff0f5" filter="url(#glow)">
+
+      <circle cx="273" cy="49" r="1.5">
+        <animate attributeName="opacity"
+                 values=".15;.9;.15"
+                 dur="6s" repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="458" cy="32" r="1.2">
+        <animate attributeName="opacity"
+                 values=".2;1;.2"
+                 dur="9s" begin="-3s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="713" cy="72" r="1.6">
+        <animate attributeName="opacity"
+                 values=".2;.85;.2"
+                 dur="12s" begin="-6s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="1097" cy="50" r="1.5">
+        <animate attributeName="opacity"
+                 values=".1;.85;.1"
+                 dur="6s" begin="-2s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+    </g>
+
+    <!-- Shooting star -->
+
+    <g opacity="0">
+      <path d="M0 0 L-52 -19"
+            stroke="#e9d5ef"
+            stroke-width="1.2"
+            opacity=".7"/>
+
+      <circle r="1.8" fill="#fff5ff"/>
+
+      <animateMotion
+        path="M570 18 L1100 215"
+        dur="36s"
+        keyPoints="0;0;1;1"
+        keyTimes="0;.2;.25;1"
+        calcMode="linear"
+        repeatCount="indefinite"/>
+
+      <animate attributeName="opacity"
+               values="0;0;1;0;0"
+               keyTimes="0;.2;.215;.25;1"
+               dur="36s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- ==========================================
+         LAYER 02 — MOON
+         ========================================== -->
+
+    <circle cx="935" cy="91" r="143"
+            fill="url(#moonGlow)">
+      <animate attributeName="opacity"
+               values=".8;1;.8"
+               dur="18s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="935" cy="91" r="43"
+            fill="url(#moonSurface)"/>
+
+    <!-- Moon surface texture -->
+
+    <g fill="#b19ab9" opacity=".16">
+
+      <path d="M915 65 Q928 54 939 68
+               Q945 78 935 86
+               Q920 85 915 65Z"/>
+
+      <path d="M951 82 Q968 90 963 106
+               Q950 115 945 101Z"/>
+
+      <ellipse cx="922" cy="111" rx="11" ry="8"/>
+      <ellipse cx="950" cy="61" rx="7" ry="4"/>
+      <ellipse cx="910" cy="92" rx="5" ry="7"/>
+
+    </g>
+
+    <!-- Clouds crossing the moon -->
+
+    <g fill="#b4a0bc" filter="url(#mistBlur)" opacity=".17">
+
+      <path d="M730 110 Q810 86 890 113
+               T1040 114 T1200 106
+               V130 H730Z">
+
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="-45 0;45 0;-45 0"
+          dur="36s"
+          repeatCount="indefinite"/>
+
+      </path>
+
+      <path d="M-100 83 Q45 63 170 88
+               T350 85 T560 85
+               V100 H-100Z">
+
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="0 0;75 0;0 0"
+          dur="36s"
+          repeatCount="indefinite"/>
+
+      </path>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 03 — DISTANT MOUNTAINS
+         ========================================== -->
+
+    <path d="
+      M0 223
+      L55 192 L105 207
+      L185 148 L235 190
+      L306 155 L362 203
+      L431 160 L503 205
+      L575 170 L640 211
+      L709 147 L780 208
+      L850 177 L912 216
+      L1001 151 L1079 206
+      L1144 171 L1200 211
+      V310 H0Z"
+      fill="#51445e"
+      opacity=".73"/>
+
+    <!-- Mount Fuji -->
+
+    <path d="
+      M193 276
+      Q277 250 343 198
+      L402 144
+      Q430 118 449 76
+      L468 72
+      Q483 116 518 153
+      Q592 231 711 277Z"
+      fill="url(#mountain)"/>
+
+    <!-- Fuji snow cap -->
+
+    <path d="
+      M343 198
+      L402 144
+      Q430 118 449 76
+      L468 72
+      Q483 116 518 153
+      L551 188
+      L518 176
+      L505 154
+      L492 169
+      L477 149
+      L462 175
+      L447 150
+      L429 174
+      L414 155
+      L390 179
+      L377 171Z"
+      fill="url(#snow)"
+      opacity=".88"/>
+
+    <!-- Snow ridges -->
+
+    <g class="fine-line"
+       stroke="#e2d8e8" stroke-width="1.5"
+       opacity=".37">
+
+      <path d="M458 82 Q451 113 440 136 L429 154"/>
+      <path d="M466 88 Q478 129 494 145"/>
+      <path d="M448 99 Q426 136 399 160"/>
+      <path d="M481 118 L515 161 L528 172"/>
+
+    </g>
+
+    <!-- Mountain rock contours -->
+
+    <g class="fine-line"
+       stroke="#27263e"
+       stroke-width="2"
+       opacity=".24">
+
+      <path d="M410 175 Q365 227 307 250"/>
+      <path d="M435 178 Q412 229 381 258"/>
+      <path d="M478 171 Q502 222 569 260"/>
+      <path d="M510 178 Q545 221 617 257"/>
+
+    </g>
+
+    <!-- Near mountain ridge -->
+
+    <path d="
+      M0 256
+      Q88 207 165 249
+      T332 243
+      Q402 208 478 258
+      T663 243
+      Q742 201 821 254
+      T1008 240
+      Q1100 212 1200 252
+      V330 H0Z"
+      fill="#343047"/>
+
+    <path d="
+      M0 282
+      Q100 243 210 272
+      Q288 239 395 283
+      T615 269
+      Q744 238 850 281
+      T1050 270
+      Q1120 249 1200 278
+      V330 H0Z"
+      fill="#28283c"/>
+
+    <!-- ==========================================
+         LAYER 04 — FOREST
+         ========================================== -->
+
+    <g color="#302c43" opacity=".85">
+
+      <use xlink:href="#pine" transform="translate(35 280) scale(.82)"/>
+      <use xlink:href="#pine" transform="translate(83 277) scale(.56)"/>
+      <use xlink:href="#pine" transform="translate(125 287) scale(.7)"/>
+      <use xlink:href="#pine" transform="translate(171 283) scale(.42)"/>
+      <use xlink:href="#pine" transform="translate(208 287) scale(.48)"/>
+      <use xlink:href="#pine" transform="translate(254 290) scale(.36)"/>
+
+      <use xlink:href="#pine" transform="translate(761 282) scale(.42)"/>
+      <use xlink:href="#pine" transform="translate(802 285) scale(.54)"/>
+      <use xlink:href="#pine" transform="translate(850 283) scale(.65)"/>
+      <use xlink:href="#pine" transform="translate(893 286) scale(.47)"/>
+      <use xlink:href="#pine" transform="translate(951 280) scale(.73)"/>
+      <use xlink:href="#pine" transform="translate(1008 282) scale(.9)"/>
+      <use xlink:href="#pine" transform="translate(1065 286) scale(.64)"/>
+      <use xlink:href="#pine" transform="translate(1121 285) scale(.85)"/>
+      <use xlink:href="#pine" transform="translate(1174 280) scale(.7)"/>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 05 — PAGODA
+         ========================================== -->
+
+    <g transform="translate(1033 274) scale(.85)">
+
+      <!-- Foundation -->
+
+      <path d="M-74 0 H74 L65 -11 H-65Z"
+            fill="#554354"/>
+
+      <rect x="-58" y="-41" width="116" height="31"
+            fill="#5a394c"/>
+
+      <!-- Ground level pillars -->
+
+      <g fill="#975c69">
+        <rect x="-54" y="-44" width="7" height="35"/>
+        <rect x="-23" y="-44" width="6" height="35"/>
+        <rect x="17" y="-44" width="6" height="35"/>
+        <rect x="47" y="-44" width="7" height="35"/>
+      </g>
+
+      <g fill="#e6b67d">
+        <rect x="-43" y="-36" width="18" height="20"/>
+        <rect x="25" y="-36" width="18" height="20"/>
+      </g>
+
+      <rect x="-14" y="-36" width="28" height="25"
+            fill="#291f30"/>
+
+      <use xlink:href="#roof" transform="translate(0 -43)"/>
+
+      <!-- Second level -->
+
+      <rect x="-44" y="-83" width="88" height="27"
+            fill="#674355"/>
+
+      <g fill="#e3b17e">
+        <rect x="-34" y="-78" width="17" height="17"/>
+        <rect x="-8" y="-78" width="16" height="17"/>
+        <rect x="17" y="-78" width="17" height="17"/>
+      </g>
+
+      <g fill="#6e4556">
+        <rect x="-27" y="-78" width="2" height="17"/>
+        <rect x="-1" y="-78" width="2" height="17"/>
+        <rect x="24" y="-78" width="2" height="17"/>
+      </g>
+
+      <use xlink:href="#roof"
+           transform="translate(0 -83) scale(.84)"/>
+
+      <!-- Third level -->
+
+      <rect x="-31" y="-118" width="62" height="25"
+            fill="#694557"/>
+
+      <rect x="-23" y="-112" width="13" height="14"
+            fill="#e4b784"/>
+
+      <rect x="10" y="-112" width="13" height="14"
+            fill="#e4b784"/>
+
+      <use xlink:href="#roof"
+           transform="translate(0 -118) scale(.68)"/>
+
+      <!-- Fourth level -->
+
+      <rect x="-21" y="-146" width="42" height="19"
+            fill="#704759"/>
+
+      <rect x="-8" y="-141" width="16" height="11"
+            fill="#e4b784"/>
+
+      <use xlink:href="#roof"
+           transform="translate(0 -146) scale(.5)"/>
+
+      <!-- Ornamental spire -->
+
+      <path d="M0 -159 V-190"
+            stroke="#b18a9b" stroke-width="2"/>
+
+      <g stroke="#b18a9b" fill="none">
+        <ellipse cy="-164" rx="8" ry="2"/>
+        <ellipse cy="-171" rx="6" ry="1.8"/>
+        <ellipse cy="-178" rx="4.5" ry="1.5"/>
+      </g>
+
+      <circle cy="-191" r="2.5" fill="#d6b3ad"/>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 06 — TORII GATE
+         ========================================== -->
+
+    <g transform="translate(192 294) scale(.83)">
+
+      <!-- Stone bases -->
+
+      <path d="M-54 0 H-33 L-36 -11 H-51Z"
+            fill="#645360"/>
+
+      <path d="M33 0 H54 L51 -11 H36Z"
+            fill="#645360"/>
+
+      <!-- Vermilion pillars -->
+
+      <path d="M-51 -11 H-36 L-32 -101 H-47Z"
+            fill="#ad5967"/>
+
+      <path d="M36 -11 H51 L47 -101 H32Z"
+            fill="#ad5967"/>
+
+      <path d="M-46 -98 L-49 -12"
+            stroke="#d48a89" stroke-width="2.5"/>
+
+      <path d="M35 -99 L39 -12"
+            stroke="#d48a89" stroke-width="2.5"/>
+
+      <!-- Lower crossbeam -->
+
+      <rect x="-63" y="-84" width="126" height="10"
+            fill="#8e4657"/>
+
+      <rect x="-63" y="-84" width="126" height="2"
+            fill="#d18486"/>
+
+      <!-- Upper curved beam -->
+
+      <path d="M-80 -114
+               Q0 -105 80 -114
+               L72 -102
+               Q0 -94 -72 -102Z"
+            fill="#211e30"/>
+
+      <path d="M-72 -102 Q0 -94 72 -102
+               L67 -94
+               Q0 -87 -67 -94Z"
+            fill="#b36370"/>
+
+      <rect x="-5" y="-100" width="10" height="26"
+            fill="#ae6270"/>
+
+      <!-- Decorative rope -->
+
+      <path d="M-34 -70 Q0 -53 34 -70"
+            stroke="#cbb08c"
+            stroke-width="2.5"
+            fill="none"/>
+
+      <g fill="#dbc9bb">
+        <path d="M-19 -64 L-12 -59 L-17 -54 L-10 -49 L-18 -46Z"/>
+        <path d="M-3 -61 L4 -56 L-1 -51 L6 -46 L-2 -43Z"/>
+        <path d="M13 -64 L20 -59 L15 -54 L22 -49 L14 -46Z"/>
+      </g>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 07 — RIVER & REFLECTIONS
+         ========================================== -->
+
+    <path d="
+      M0 296
+      Q180 285 360 299
+      Q560 310 760 294
+      Q980 282 1200 298
+      V420 H0Z"
+      fill="url(#river)"/>
+
+    <!-- Moonlight on water -->
+
+    <path d="M901 294
+             L967 294
+             L1060 420
+             H805Z"
+          fill="url(#riverLight)"
+          opacity=".65"/>
+
+    <!-- Horizontal water texture -->
+
+    <g fill="none"
+       stroke="#ac8aa8"
+       stroke-linecap="round"
+       opacity=".19">
+
+      <path d="M35 306 H137 M182 310 H263 M306 304 H401"/>
+      <path d="M495 313 H573 M638 305 H733"/>
+      <path d="M794 310 H872 M913 303 H967 M1050 308 H1170"/>
+      <path d="M8 328 H119 M146 334 H288 M355 325 H450"/>
+      <path d="M510 332 H620 M688 325 H771 M831 339 H922"/>
+      <path d="M1008 329 H1080 M1101 336 H1192"/>
+      <path d="M52 357 H211 M277 349 H368 M431 364 H561"/>
+      <path d="M616 355 H739 M784 368 H876 M943 357 H1063"/>
+      <path d="M80 393 H231 M330 384 H479 M571 396 H699"/>
+      <path d="M805 389 H930 M1020 397 H1170"/>
+
+    </g>
+
+    <!-- Moving silver reflection lines -->
+
+    <g stroke="#e8c4d9"
+       stroke-linecap="round"
+       fill="none">
+
+      <path d="M913 309 H968" stroke-width="2" opacity=".37">
+        <animateTransform attributeName="transform"
+                          type="translate"
+                          values="-8 0;11 0;-8 0"
+                          dur="6s" repeatCount="indefinite"/>
+      </path>
+
+      <path d="M897 324 H983" stroke-width="2" opacity=".29">
+        <animateTransform attributeName="transform"
+                          type="translate"
+                          values="7 0;-13 0;7 0"
+                          dur="9s" repeatCount="indefinite"/>
+      </path>
+
+      <path d="M884 344 H1002" stroke-width="2" opacity=".23">
+        <animateTransform attributeName="transform"
+                          type="translate"
+                          values="-16 0;13 0;-16 0"
+                          dur="12s" repeatCount="indefinite"/>
+      </path>
+
+      <path d="M866 374 H1019" stroke-width="2.5" opacity=".14">
+        <animateTransform attributeName="transform"
+                          type="translate"
+                          values="15 0;-18 0;15 0"
+                          dur="12s" repeatCount="indefinite"/>
+      </path>
+
+    </g>
+
+    <!-- Lantern reflections -->
+
+    <g stroke="#efbd90" stroke-linecap="round"
+       fill="none" opacity=".22">
+
+      <path d="M263 330 H299 M257 342 H306 M245 355 H316"/>
+      <path d="M1094 332 H1130 M1081 346 H1140 M1074 360 H1148"/>
+
+      <animate attributeName="opacity"
+               values=".15;.32;.15"
+               dur="6s" repeatCount="indefinite"/>
+
+    </g>
+
+    <!-- Expanding water ripples -->
+
+    <g fill="none" stroke="#c5a1bb">
+
+      <ellipse cx="360" cy="353" rx="8" ry="2">
+        <animate attributeName="rx"
+                 values="8;55" dur="9s"
+                 repeatCount="indefinite"/>
+        <animate attributeName="ry"
+                 values="2;9" dur="9s"
+                 repeatCount="indefinite"/>
+        <animate attributeName="opacity"
+                 values=".3;0" dur="9s"
+                 repeatCount="indefinite"/>
+      </ellipse>
+
+      <ellipse cx="782" cy="382" rx="5" ry="1.5">
+        <animate attributeName="rx"
+                 values="5;43" dur="12s"
+                 begin="-5s" repeatCount="indefinite"/>
+        <animate attributeName="ry"
+                 values="1.5;8" dur="12s"
+                 begin="-5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity"
+                 values=".23;0" dur="12s"
+                 begin="-5s" repeatCount="indefinite"/>
+      </ellipse>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 08 — RIVER BANKS
+         ========================================== -->
+
+    <path d="M0 290 Q80 299 129 320
+             Q191 338 254 363
+             Q156 389 0 420Z"
+          fill="#242234"/>
+
+    <path d="M1200 289
+             Q1123 303 1070 321
+             Q1027 344 989 379
+             Q1100 405 1200 420Z"
+          fill="#242234"/>
+
+    <!-- Textured bank stones -->
+
+    <g fill="#514354" stroke="#322b3e" stroke-width="1">
+
+      <path d="M35 331 L56 312 L80 316 L94 333Z"/>
+      <path d="M101 352 L116 337 L143 341 L155 355Z"/>
+      <path d="M158 373 L177 357 L200 365 L210 378Z"/>
+      <path d="M6 384 L31 362 L55 369 L62 391Z"/>
+
+      <path d="M1055 356 L1072 340 L1096 343 L1107 359Z"/>
+      <path d="M1101 322 L1122 310 L1141 316 L1154 333Z"/>
+      <path d="M1140 380 L1165 353 L1193 364 L1200 386Z"/>
+
+    </g>
+
+    <!-- Grass and reeds -->
+
+    <g stroke="#756078"
+       stroke-width="1.6"
+       stroke-linecap="round"
+       fill="none"
+       opacity=".8">
+
+      <path d="M36 357 Q24 333 27 321 M36 357 Q38 329 48 319"/>
+      <path d="M90 370 Q79 347 72 342 M90 370 Q100 348 106 335"/>
+      <path d="M181 389 Q170 365 166 357 M181 389 Q182 364 196 350"/>
+      <path d="M1065 390 Q1050 370 1044 357 M1065 390 Q1067 361 1076 351"/>
+      <path d="M1128 348 Q1114 331 1114 319 M1128 348 Q1138 328 1140 315"/>
+      <path d="M1185 400 Q1175 373 1162 363 M1185 400 Q1189 375 1197 367"/>
+
+    </g>
+
+    <!-- Stone lanterns -->
+
+    <use xlink:href="#stoneLantern"
+         transform="translate(275 331) scale(.72)"/>
+
+    <use xlink:href="#stoneLantern"
+         transform="translate(1112 330) scale(.86)"/>
+
+    <use xlink:href="#stoneLantern"
+         transform="translate(130 380) scale(.65)"/>
+
+    <!-- ==========================================
+         LAYER 09 — ATMOSPHERIC MIST
+         ========================================== -->
+
+    <g fill="url(#mistGradient)"
+       filter="url(#mistBlur)">
+
+      <ellipse cx="350" cy="270" rx="390" ry="13">
+        <animateTransform attributeName="transform"
+                          type="translate"
+                          values="-50 0;80 4;-50 0"
+                          dur="36s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <ellipse cx="850" cy="284" rx="340" ry="9">
+        <animateTransform attributeName="transform"
+                          type="translate"
+                          values="60 0;-70 0;60 0"
+                          dur="36s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <ellipse cx="600" cy="325" rx="490" ry="7"
+               opacity=".45">
+        <animateTransform attributeName="transform"
+                          type="translate"
+                          values="-65 0;65 0;-65 0"
+                          dur="36s" repeatCount="indefinite"/>
+      </ellipse>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 10 — DISTANT SAKURA TREES
+         ========================================== -->
+
+    <g opacity=".55">
+
+      <g transform="translate(74 291) scale(.6)">
+        <path d="M0 0 Q13 -71 3 -125
+                 M6 -80 Q-25 -108 -43 -112
+                 M6 -95 Q39 -107 55 -136"
+              stroke="#4b3549" stroke-width="8"
+              fill="none" stroke-linecap="round"/>
+
+        <use xlink:href="#cluster" transform="translate(-43 -112)"/>
+        <use xlink:href="#cluster" transform="translate(3 -130) scale(1.1)"/>
+        <use xlink:href="#cluster" transform="translate(51 -133)"/>
+      </g>
+
+      <g transform="translate(1140 292) scale(.58)">
+        <path d="M0 0 Q-15 -64 0 -113
+                 M-7 -72 Q-38 -104 -53 -105
+                 M-5 -85 Q28 -109 48 -121"
+              stroke="#50374b" stroke-width="9"
+              fill="none" stroke-linecap="round"/>
+
+        <use xlink:href="#cluster" transform="translate(-52 -105)"/>
+        <use xlink:href="#cluster" transform="translate(0 -126)"/>
+        <use xlink:href="#cluster" transform="translate(48 -121)"/>
+      </g>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 11 — NEURAL CONSTELLATIONS
+         ========================================== -->
+
+    <g opacity=".29">
+
+      <g stroke="#c4a0ce" stroke-width=".8" fill="none">
+
+        <path d="M284 91 L325 57 L368 86 L395 42"/>
+        <path d="M325 57 L353 23 L395 42 L368 86"/>
+        <path d="M284 91 L315 121 L368 86"/>
+
+        <path d="M752 70 L792 38 L828 76 L864 32"/>
+        <path d="M792 38 L816 14 L864 32 L828 76"/>
+
+      </g>
+
+      <g fill="#e9c5ed">
+
+        <circle cx="284" cy="91" r="2"/>
+        <circle cx="325" cy="57" r="2.5"/>
+        <circle cx="368" cy="86" r="2"/>
+        <circle cx="395" cy="42" r="1.8"/>
+        <circle cx="353" cy="23" r="1.8"/>
+        <circle cx="315" cy="121" r="1.7"/>
+
+        <circle cx="752" cy="70" r="1.8"/>
+        <circle cx="792" cy="38" r="2.5"/>
+        <circle cx="828" cy="76" r="2"/>
+        <circle cx="864" cy="32" r="1.8"/>
+        <circle cx="816" cy="14" r="1.7"/>
+
+      </g>
+
+      <!-- Traveling neural pulses -->
+
+      <circle r="2.5" fill="#f4d0f5" filter="url(#glow)">
+
+        <animateMotion
+          path="M284 91 L325 57 L368 86 L395 42"
+          dur="6s" repeatCount="indefinite"/>
+
+        <animate attributeName="opacity"
+                 values="0;1;1;0"
+                 keyTimes="0;.15;.85;1"
+                 dur="6s" repeatCount="indefinite"/>
+
+      </circle>
+
+      <circle r="2" fill="#f4d0f5" filter="url(#glow)">
+
+        <animateMotion
+          path="M752 70 L792 38 L828 76 L864 32"
+          dur="9s" begin="-3s"
+          repeatCount="indefinite"/>
+
+      </circle>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 12 — FOREGROUND SAKURA TREE
+         ========================================== -->
+
+    <!-- Left tree: textured trunk and roots -->
+
+    <g>
+
+      <path d="
+        M-18 436
+        Q9 363 15 297
+        Q23 238 10 177
+        Q-3 120 -27 67
+        L8 52
+        Q46 124 57 187
+        Q64 232 47 302
+        Q34 373 55 436Z"
+        fill="url(#wood)"/>
+
+      <path d="M0 413 Q44 388 80 397
+               Q54 409 41 425Z"
+            fill="#3f2d40"/>
+
+      <path d="M12 393 Q-3 348 10 286
+               Q24 230 16 185"
+            stroke="#967084"
+            stroke-width="3.5"
+            opacity=".4"
+            fill="none"/>
+
+      <path d="M30 410 Q13 370 30 304
+               T35 205 T4 107"
+            stroke="#1d1927"
+            stroke-width="4"
+            opacity=".5"
+            fill="none"/>
+
+      <path d="M31 334 Q46 291 44 258
+               M21 180 Q18 139 0 105
+               M34 234 Q27 211 34 192"
+            stroke="#b18b9e"
+            stroke-width="1.4"
+            opacity=".32"
+            fill="none"/>
+
+      <!-- Large branching canopy -->
+
+      <g>
+
+        <animateTransform attributeName="transform"
+                          type="rotate"
+                          values="0 25 180;.8 25 180;0 25 180;-.8 25 180;0 25 180"
+                          dur="12s"
+                          repeatCount="indefinite"/>
+
+        <g fill="none"
+           stroke="url(#wood)"
+           stroke-linecap="round">
+
+          <path d="M26 184
+                   Q81 103 166 77
+                   Q233 54 306 5"
+                stroke-width="18"/>
+
+          <path d="M57 145 Q115 141 176 115
+                   Q216 91 258 103"
+                stroke-width="10"/>
+
+          <path d="M101 103 Q102 57 75 -2"
+                stroke-width="9"/>
+
+          <path d="M165 78 Q183 36 174 -15"
+                stroke-width="7"/>
+
+          <path d="M211 55 Q260 77 319 54"
+                stroke-width="6"/>
+
+          <path d="M176 115 Q207 144 246 141"
+                stroke-width="5"/>
+
+          <path d="M251 34 Q276 15 280 -14"
+                stroke-width="4"/>
+
+          <path d="M26 222 Q82 192 129 200
+                   Q172 210 212 185"
+                stroke-width="11"/>
+
+          <path d="M91 199 Q106 166 135 150"
+                stroke-width="5"/>
+
+          <path d="M130 201 Q160 232 202 226"
+                stroke-width="4"/>
+
+        </g>
+
+        <!-- Bark highlights on branches -->
+
+        <g fill="none" stroke="#b0889b"
+           stroke-width="2" opacity=".3"
+           stroke-linecap="round">
+
+          <path d="M36 171 Q100 101 169 83 Q232 62 290 21"/>
+          <path d="M62 141 Q110 140 167 117"/>
+          <path d="M33 218 Q77 198 127 204"/>
+
+        </g>
+
+        <!-- Deep canopy layers -->
+
+        <g opacity=".55" filter="url(#softBlur)">
+
+          <use xlink:href="#cluster" transform="translate(45 22) scale(1.7)"/>
+          <use xlink:href="#cluster" transform="translate(112 16) scale(1.45)"/>
+          <use xlink:href="#cluster" transform="translate(184 18) scale(1.6)"/>
+          <use xlink:href="#cluster" transform="translate(251 15) scale(1.5)"/>
+          <use xlink:href="#cluster" transform="translate(58 108) scale(1.4)"/>
+          <use xlink:href="#cluster" transform="translate(133 106) scale(1.25)"/>
+
+        </g>
+
+        <!-- Detailed blossom clusters -->
+
+        <use xlink:href="#cluster" transform="translate(15 28) rotate(-15) scale(1.2)"/>
+        <use xlink:href="#cluster" transform="translate(66 4) rotate(13) scale(1.25)"/>
+        <use xlink:href="#cluster" transform="translate(104 38) rotate(25) scale(1.13)"/>
+        <use xlink:href="#cluster" transform="translate(144 15) rotate(-10) scale(1.4)"/>
+        <use xlink:href="#cluster" transform="translate(181 34) rotate(29) scale(1.1)"/>
+        <use xlink:href="#cluster" transform="translate(229 3) rotate(30) scale(1.2)"/>
+        <use xlink:href="#cluster" transform="translate(277 21) rotate(-20) scale(.92)"/>
+        <use xlink:href="#cluster" transform="translate(312 46) rotate(35) scale(.76)"/>
+
+        <use xlink:href="#cluster" transform="translate(40 91) rotate(27) scale(1.2)"/>
+        <use xlink:href="#cluster" transform="translate(99 80) rotate(-9) scale(1.04)"/>
+        <use xlink:href="#cluster" transform="translate(150 75) rotate(42) scale(1.08)"/>
+        <use xlink:href="#cluster" transform="translate(204 74) scale(.9)"/>
+        <use xlink:href="#cluster" transform="translate(253 101) rotate(30) scale(.8)"/>
+        <use xlink:href="#cluster" transform="translate(242 139) scale(.65)"/>
+
+        <use xlink:href="#cluster" transform="translate(45 191) rotate(20) scale(.85)"/>
+        <use xlink:href="#cluster" transform="translate(94 185) rotate(44) scale(.9)"/>
+        <use xlink:href="#cluster" transform="translate(132 153) scale(.68)"/>
+        <use xlink:href="#cluster" transform="translate(170 202) rotate(29) scale(.8)"/>
+        <use xlink:href="#cluster" transform="translate(208 184) rotate(-15) scale(.65)"/>
+        <use xlink:href="#cluster" transform="translate(202 226) scale(.55)"/>
+
+      </g>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 13 — RIGHT CHERRY BLOSSOM CANOPY
+         ========================================== -->
+
+    <g>
+
+      <path d="M1220 420
+               Q1167 343 1179 278
+               Q1202 203 1172 138
+               L1200 103
+               Q1248 216 1215 299
+               Q1199 361 1237 420Z"
+            fill="url(#wood)"/>
+
+      <g>
+
+        <animateTransform attributeName="transform"
+                          type="rotate"
+                          values="0 1190 145;-.7 1190 145;0 1190 145;.7 1190 145;0 1190 145"
+                          dur="18s"
+                          repeatCount="indefinite"/>
+
+        <g fill="none"
+           stroke="url(#wood)"
+           stroke-linecap="round">
+
+          <path d="M1209 150
+                   Q1154 84 1087 56
+                   Q1039 40 1001 -17"
+                stroke-width="15"/>
+
+          <path d="M1161 98
+                   Q1111 108 1064 86
+                   Q1023 68 982 77"
+                stroke-width="9"/>
+
+          <path d="M1092 60 Q1097 22 1124 -15"
+                stroke-width="7"/>
+
+          <path d="M1058 87 Q1034 111 998 124"
+                stroke-width="5"/>
+
+          <path d="M1193 201 Q1143 166 1099 181
+                   Q1071 190 1039 171"
+                stroke-width="8"/>
+
+          <path d="M1113 179 Q1100 147 1084 137"
+                stroke-width="4"/>
+
+        </g>
+
+        <g opacity=".48" filter="url(#softBlur)">
+          <use xlink:href="#cluster" transform="translate(1190 13) scale(1.7)"/>
+          <use xlink:href="#cluster" transform="translate(1123 18) scale(1.55)"/>
+          <use xlink:href="#cluster" transform="translate(1065 38) scale(1.45)"/>
+        </g>
+
+        <use xlink:href="#cluster" transform="translate(1197 37) scale(1.6)"/>
+        <use xlink:href="#cluster" transform="translate(1158 8) rotate(12) scale(1.2)"/>
+        <use xlink:href="#cluster" transform="translate(1120 31) rotate(29) scale(1.3)"/>
+        <use xlink:href="#cluster" transform="translate(1079 47) rotate(18) scale(1.06)"/>
+        <use xlink:href="#cluster" transform="translate(1039 19) scale(.92)"/>
+        <use xlink:href="#cluster" transform="translate(1005 3) rotate(40) scale(.8)"/>
+
+        <use xlink:href="#cluster" transform="translate(1180 108) rotate(20) scale(1.1)"/>
+        <use xlink:href="#cluster" transform="translate(1133 100) scale(.95)"/>
+        <use xlink:href="#cluster" transform="translate(1081 87) rotate(37) scale(.87)"/>
+        <use xlink:href="#cluster" transform="translate(1027 82) scale(.77)"/>
+        <use xlink:href="#cluster" transform="translate(985 77) rotate(19) scale(.6)"/>
+        <use xlink:href="#cluster" transform="translate(998 124) scale(.58)"/>
+
+        <use xlink:href="#cluster" transform="translate(1167 180) rotate(42) scale(.9)"/>
+        <use xlink:href="#cluster" transform="translate(1112 179) scale(.83)"/>
+        <use xlink:href="#cluster" transform="translate(1084 137) rotate(27) scale(.64)"/>
+        <use xlink:href="#cluster" transform="translate(1040 172) scale(.65)"/>
+
+      </g>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 14 — DISTANT FALLING PETALS
+         ========================================== -->
+
+    <g opacity=".36" filter="url(#petalBlur)">
+
+      <g>
+        <animateMotion
+          path="M30 -30 C120 110 45 210 200 275 S275 380 330 455"
+          dur="36s" begin="-10s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.33)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M180 -30 C250 80 170 190 325 270 S390 370 430 455"
+          dur="36s" begin="-21s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.26)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M360 -30 C455 100 320 190 480 280 S550 370 570 455"
+          dur="18s" begin="-8s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.3)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M520 -30 C590 75 465 200 650 280 S715 390 780 455"
+          dur="36s" begin="-15s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.28)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M700 -30 C785 110 690 205 855 280 S930 385 950 455"
+          dur="18s" begin="-14s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.32)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M890 -30 C980 100 880 205 1030 290 S1110 390 1180 455"
+          dur="36s" begin="-25s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.35)"/>
+      </g>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 15 — MID-GROUND PETALS
+         ========================================== -->
+
+    <g opacity=".77">
+
+      <g>
+        <animateMotion
+          path="M-60 -30 C110 65 -20 160 160 255 S200 390 315 460"
+          dur="18s" begin="-2s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.65)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M90 -30 C200 70 80 155 240 225 S290 365 370 460"
+          dur="36s" begin="-16s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.51)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M220 -30 C300 85 190 145 345 235 S415 370 500 460"
+          dur="18s" begin="-9s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.57)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M350 -30 C465 75 330 180 500 260 S555 380 620 460"
+          dur="36s" begin="-31s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.48)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M480 -30 C550 95 455 185 600 270 S650 380 740 460"
+          dur="18s" begin="-13s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.61)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M630 -30 C720 70 590 180 765 265 S830 380 900 460"
+          dur="36s" begin="-18s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.52)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M770 -30 C875 80 750 180 910 265 S980 380 1020 460"
+          dur="18s" begin="-6s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.62)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M920 -30 C1050 60 895 170 1070 265 S1150 380 1220 460"
+          dur="36s" begin="-12s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.55)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M1080 -30 C1190 70 1030 180 1210 265 S1270 380 1340 460"
+          dur="18s" begin="-15s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.7)"/>
+      </g>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 16 — FLOATING FIREFLIES
+         ========================================== -->
+
+    <g fill="#ffe4ae" filter="url(#glow)">
+
+      <g>
+        <circle r="1.8"/>
+        <animateMotion
+          path="M110 340 Q160 290 180 328 T110 340"
+          dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity"
+                 values=".1;.9;.4;.1"
+                 dur="4s" repeatCount="indefinite"/>
+      </g>
+
+      <g>
+        <circle r="1.5"/>
+        <animateMotion
+          path="M280 355 Q330 310 365 347 T280 355"
+          dur="18s" repeatCount="indefinite"/>
+        <animate attributeName="opacity"
+                 values="0;.8;.2;0"
+                 dur="6s" repeatCount="indefinite"/>
+      </g>
+
+      <g>
+        <circle r="1.7"/>
+        <animateMotion
+          path="M965 344 Q1015 290 1075 335 T965 344"
+          dur="18s" repeatCount="indefinite"/>
+        <animate attributeName="opacity"
+                 values=".1;1;.5;.1"
+                 dur="4s" repeatCount="indefinite"/>
+      </g>
+
+      <g>
+        <circle r="1.3"/>
+        <animateMotion
+          path="M1090 380 Q1130 310 1160 360 T1090 380"
+          dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity"
+                 values="0;.9;0"
+                 dur="6s" repeatCount="indefinite"/>
+      </g>
+
+      <circle cx="220" cy="302" r="1.5">
+        <animate attributeName="opacity"
+                 values=".1;.9;.1"
+                 dur="4s" begin="-2s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="1014" cy="308" r="1.6">
+        <animate attributeName="opacity"
+                 values=".1;.9;.1"
+                 dur="6s" begin="-4s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 17 — CINEMATIC LIGHTING
+         ========================================== -->
+
+    <rect width="1200" height="420"
+          fill="url(#vignette)"/>
+
+    <!-- Soft text contrast without a visible card -->
+
+    <ellipse cx="600" cy="201"
+             rx="375" ry="163"
+             fill="url(#textBackdrop)"/>
+
+    <!-- ==========================================
+         LAYER 18 — TYPOGRAPHY
+         ========================================== -->
+
+    <g text-anchor="middle" filter="url(#textShadow)">
+
+      <text x="600" y="120"
+            font-family="monospace"
+            font-size="11"
+            letter-spacing="6"
+            fill="#d9a6c1">
+        S A K U R A  /  桜
+      </text>
+
+      <!-- Name -->
+
+      <text x="600" y="190"
+            font-size="59"
+            font-weight="300"
+            letter-spacing="2.8"
+            fill="#fff1f6">
+        Aayush Pandey
+      </text>
+
+      <!-- Decorative ornament -->
+
+      <path d="M514 213 H578 M622 213 H686"
+            stroke="#d6a0ba"
+            stroke-width=".8"
+            opacity=".75"/>
+
+      <use xlink:href="#flower"
+           transform="translate(600 213) scale(.52)"/>
+
+      <!-- Technical identity -->
+
+      <text x="600" y="248"
+            font-size="13"
+            font-weight="400"
+            letter-spacing="4"
+            fill="#efcada">
+        AI · ML · GENERATIVE AI
+      </text>
+
+      <!-- Tagline -->
+
+      <text x="600" y="286"
+            font-family="Georgia, serif"
+            font-style="italic"
+            font-size="18"
+            letter-spacing="1.6"
+            fill="#dac4d8">
+        Intelligence, in bloom.
+      </text>
+
+    </g>
+
+    <!-- ==========================================
+         LAYER 19 — FOREGROUND PETALS
+         ========================================== -->
+
+    <g opacity=".9">
+
+      <g>
+        <animateMotion
+          path="M-90 -35 C80 60 -45 160 150 245 S225 360 300 470"
+          dur="12s" begin="-4s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(1.05)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M130 -35 C260 65 105 175 295 250 S380 375 440 470"
+          dur="18s" begin="-13s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.85)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M285 -35 C410 65 260 180 440 265 S490 380 590 470"
+          dur="12s" begin="-9s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.78)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M810 -35 C930 80 780 180 960 260 S1010 375 1100 470"
+          dur="18s" begin="-6s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(.9)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M970 -35 C1110 75 950 185 1130 265 S1190 375 1290 470"
+          dur="12s" begin="-7s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(1.1)"/>
+      </g>
+
+    </g>
+
+    <!-- Nearby out-of-focus petals -->
+
+    <g filter="url(#petalBlur)" opacity=".65">
+
+      <g>
+        <animateMotion
+          path="M-100 20 C35 100 -25 225 180 310 S240 390 315 480"
+          dur="12s" begin="-8s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(1.5)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M1040 -40 C1180 60 1050 195 1190 280 S1300 400 1350 480"
+          dur="18s" begin="-4s" repeatCount="indefinite"/>
+        <use xlink:href="#flutter" transform="scale(1.6)"/>
+      </g>
+
+    </g>
+
+    <!-- Petals floating along the river -->
+
+    <g opacity=".65">
+
+      <g>
+        <animateMotion
+          path="M-30 371 Q360 363 630 386 T1230 392"
+          dur="36s" repeatCount="indefinite"/>
+        <use xlink:href="#petal" transform="rotate(75) scale(.47 .25)"/>
+      </g>
+
+      <g>
+        <animateMotion
+          path="M-30 397 Q320 380 660 399 T1230 408"
+          dur="36s" begin="-18s"
+          repeatCount="indefinite"/>
+        <use xlink:href="#petal" transform="rotate(110) scale(.6 .28)"/>
+      </g>
+
+    </g>
+
+    <!-- Subtle outer border -->
+
+    <rect x=".7" y=".7" width="1198.6" height="418.6"
+          rx="13.3"
+          fill="none"
+          stroke="#bd91ac"
+          stroke-opacity=".24"
+          stroke-width="1.4"/>
+
+  </g>
+</svg>
