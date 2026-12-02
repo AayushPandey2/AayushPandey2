@@ -91,10 +91,10 @@ An intelligent note-making agent that transforms complex information into struct
 
 <h3>
 <img src="https://api.iconify.design/octicon/repo-24.svg?color=%23999999" width="19" alt="Repository"/>
-&nbsp; <a href="https://github.com/AayushPandey2/teachme-skill">TeachMe</a>
+&nbsp; <a href="https://github.com/AayushPandey2/frontend-skill">FormForge</a>
 </h3>
 
-A research-driven AI learning companion that turns unfamiliar topics into structured lessons, interactive exercises and deeper understanding.
+An advanced AI agent skill for crafting distinctive, production-ready frontends with refined aesthetics, intuitive UX, responsive layouts, and accessible design—without generic AI-generated interfaces.
 
 <code>Generative AI</code> <code>Education</code>
 
