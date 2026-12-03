@@ -91,10 +91,10 @@ An intelligent note-making agent that transforms complex information into struct
 
 <h3>
 <img src="https://api.iconify.design/octicon/repo-24.svg?color=%23999999" width="19" alt="Repository"/>
-&nbsp; <a href="https://github.com/AayushPandey2/teachme-skill">TeachMe</a>
+&nbsp; <a href="https://github.com/AayushPandey2/frontend-skill">FormForge</a>
 </h3>
 
-A research-driven AI learning companion that turns unfamiliar topics into structured lessons, interactive exercises and deeper understanding.
+An advanced AI agent skill for crafting distinctive, production-ready frontends with refined aesthetics, intuitive UX, responsive layouts, and accessible design—without generic AI-generated interfaces.
 
 <code>Generative AI</code> <code>Education</code>
 
@@ -251,26 +251,6 @@ Following developments in artificial intelligence, studying research papers and 
 </td>
 </tr>
 </table>
-
-<!-- ═══════════════════ CONTRIBUTIONS ═══════════════════ -->
-
-## `05` — Contribution Activity
-
-<div align="center">
-
-<a href="https://github.com/AayushPandey2">
-<img src="https://ghchart.rshah.org/777777/AayushPandey2" width="100%" alt="GitHub contribution calendar"/>
-</a>
-
-<p>
-<sub>Every commit is a small step towards something greater.</sub>
-</p>
-
-<a href="https://github.com/AayushPandey2">
-<img src="https://img.shields.io/badge/View_Activity-171717?style=flat-square&logo=github&logoColor=white" alt="View GitHub activity"/>
-</a>
-
-</div>
 
 <!-- ═══════════════════ FOOTER ═══════════════════ -->
 
