@@ -252,26 +252,6 @@ Following developments in artificial intelligence, studying research papers and 
 </tr>
 </table>
 
-<!-- ═══════════════════ CONTRIBUTIONS ═══════════════════ -->
-
-## `05` — Contribution Activity
-
-<div align="center">
-
-<a href="https://github.com/AayushPandey2">
-<img src="https://ghchart.rshah.org/777777/AayushPandey2" width="100%" alt="GitHub contribution calendar"/>
-</a>
-
-<p>
-<sub>Every commit is a small step towards something greater.</sub>
-</p>
-
-<a href="https://github.com/AayushPandey2">
-<img src="https://img.shields.io/badge/View_Activity-171717?style=flat-square&logo=github&logoColor=white" alt="View GitHub activity"/>
-</a>
-
-</div>
-
 <!-- ═══════════════════ FOOTER ═══════════════════ -->
 
 ---
