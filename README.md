@@ -126,8 +126,6 @@ A machine learning collection focused on understanding algorithms, mathematical 
 
 <div align="center">
 
-<sub>好奇心 &nbsp; · &nbsp; 知識 &nbsp; · &nbsp; 創造</sub>
-
 <h3>Intelligence, in bloom.</h3>
 
 <sub>CURIOSITY &nbsp; / &nbsp; KNOWLEDGE &nbsp; / &nbsp; CREATION</sub>
