@@ -12,7 +12,7 @@
 
 <!-- ═══════════════════ PROJECTS ═══════════════════ -->
 
-## `03` — Selected Works
+## `01` — Selected Works
 
 *Turning curiosity into code, and ideas into applications.*
 
@@ -119,94 +119,6 @@ A machine learning collection focused on understanding algorithms, mathematical 
 <p align="right">
 <a href="https://github.com/AayushPandey2?tab=repositories">Explore all repositories ↗</a>
 </p>
-
-<!-- ═══════════════════ EXPLORATION ═══════════════════ -->
-
-## `04` — Areas of Exploration
-
-*The disciplines, ideas and technologies that drive my curiosity.*
-
-<table>
-<tr>
-<td width="32%">
-<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23999999" width="23" alt=""/>
-&nbsp; <b>Machine Learning</b>
-</td>
-<td>
-Understanding how algorithms discover patterns, learn from data and generalize to unseen examples.
-</td>
-</tr>
-
-<tr>
-<td>
-<img src="https://api.iconify.design/lucide/network.svg?color=%23999999" width="23" alt=""/>
-&nbsp; <b>Deep Learning</b>
-</td>
-<td>
-Exploring neural architectures, representation learning, optimization techniques and complex computational models.
-</td>
-</tr>
-
-<tr>
-<td>
-<img src="https://api.iconify.design/lucide/sparkles.svg?color=%23999999" width="23" alt=""/>
-&nbsp; <b>Generative AI</b>
-</td>
-<td>
-Investigating models capable of generating text, images, code and other forms of structured content.
-</td>
-</tr>
-
-<tr>
-<td>
-<img src="https://api.iconify.design/lucide/message-square-code.svg?color=%23999999" width="23" alt=""/>
-&nbsp; <b>Language Models</b>
-</td>
-<td>
-Understanding transformer architectures, attention mechanisms, tokenization, model training and inference.
-</td>
-</tr>
-
-<tr>
-<td>
-<img src="https://api.iconify.design/lucide/bot.svg?color=%23999999" width="23" alt=""/>
-&nbsp; <b>Agentic AI</b>
-</td>
-<td>
-Exploring intelligent agents, tool integration, planning, memory and multi-step autonomous workflows.
-</td>
-</tr>
-
-<tr>
-<td>
-<img src="https://api.iconify.design/lucide/sigma.svg?color=%23999999" width="23" alt=""/>
-&nbsp; <b>Applied Mathematics</b>
-</td>
-<td>
-Studying linear algebra, calculus, probability, statistics and the optimization principles underlying machine intelligence.
-</td>
-</tr>
-
-<tr>
-<td>
-<img src="https://api.iconify.design/lucide/cpu.svg?color=%23999999" width="23" alt=""/>
-&nbsp; <b>AI Engineering</b>
-</td>
-<td>
-Exploring how intelligent models can be integrated into efficient, reliable and practical software systems.
-</td>
-</tr>
-
-<tr>
-<td>
-<img src="https://api.iconify.design/lucide/book-open.svg?color=%23999999" width="23" alt=""/>
-&nbsp; <b>AI Research</b>
-</td>
-<td>
-Following developments in artificial intelligence, studying research papers and experimenting with emerging ideas.
-</td>
-</tr>
-</table>
 
 <!-- ═══════════════════ FOOTER ═══════════════════ -->
 
