@@ -7,7 +7,7 @@
 
 <!-- ═══════════════════ TECH STACK ═══════════════════ -->
 <p align="center">
-  <img src="./assets/tech-stack.svg" alt="Tech Stack — Python, C, C++, PyTorch, NumPy, Pandas, SciPy, Matplotlib, Seaborn, Git, GitHub, HTML" width="100%" />
+  <img src="./assets/tech_stack.svg" alt="Tech Stack — Python, C, C++, PyTorch, NumPy, Pandas, SciPy, Matplotlib, Seaborn, Git, GitHub, HTML" width="100%" />
 </p>
 
 <!-- ═══════════════════ PROJECTS ═══════════════════ -->
