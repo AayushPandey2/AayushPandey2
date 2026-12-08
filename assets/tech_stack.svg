@@ -1,0 +1,480 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="152" viewBox="0 0 1024 152" role="img" aria-labelledby="title desc">
+  <title id="title">AAYUSH PANDEY — TECH STACK</title>
+  <desc id="desc">Compact Shoji-Lattice Frosted Dock tech stack strip for Aayush Pandey with glowing kumiko shoji side panels, center sakura-gold spotlight, drifting petals, fireflies, and a seamless right-to-left circular loop of Python, C, C++, PyTorch, NumPy, Pandas, SciPy, Matplotlib, Seaborn, Git, GitHub, and HTML.</desc>
+  <defs>
+    <clipPath id="stripFrame">
+      <rect width="1024" height="152" rx="12"/>
+    </clipPath>
+
+    <!-- Smooth mist fade mask between the left and right shoji screens -->
+    <linearGradient id="dockFadeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="8%" stop-color="#000000"/>
+      <stop offset="15%" stop-color="#ffffff"/>
+      <stop offset="85%" stop-color="#ffffff"/>
+      <stop offset="92%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="dockFade">
+      <rect x="0" y="0" width="1024" height="152" fill="url(#dockFadeGrad)"/>
+    </mask>
+
+    <!-- Deep twilight backdrop -->
+    <linearGradient id="twilightBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e0b1e"/>
+      <stop offset="50%" stop-color="#1b1536"/>
+      <stop offset="100%" stop-color="#110d24"/>
+    </linearGradient>
+
+    <!-- Warm sakura-gold center spotlight -->
+    <radialGradient id="centerSpotlight" cx="50%" cy="78%" r="44%">
+      <stop offset="0%" stop-color="#ffe28e" stop-opacity="0.34"/>
+      <stop offset="40%" stop-color="#f7bfd5" stop-opacity="0.18"/>
+      <stop offset="78%" stop-color="#c3b4ec" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#1b1536" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Shoji paper warm glow -->
+    <radialGradient id="shojiPaperGlow" cx="50%" cy="55%" r="65%">
+      <stop offset="0%" stop-color="#ffe7c7" stop-opacity="0.78"/>
+      <stop offset="55%" stop-color="#f7bfd5" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#4e3869" stop-opacity="0.28"/>
+    </radialGradient>
+
+    <!-- Frosted glass dock surface -->
+    <linearGradient id="dockGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#e7cbf7" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#120d24" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="dockRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c3b4ec" stop-opacity="0.05"/>
+      <stop offset="25%" stop-color="#f7bfd5" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#ffe28e" stop-opacity="0.58"/>
+      <stop offset="75%" stop-color="#f7bfd5" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#c3b4ec" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- Firefly & Petal -->
+    <radialGradient id="ffGlow">
+      <stop offset="0%" stop-color="#ffffdf" stop-opacity="1"/>
+      <stop offset="30%" stop-color="#e4ff82" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#b8f052" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9be040" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="petalGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#fff4f8"/>
+      <stop offset="55%" stop-color="#f7bfd5"/>
+      <stop offset="100%" stop-color="#d989ae"/>
+    </linearGradient>
+
+    <g id="sakuraPetal">
+      <path d="M0 4.5 C-2.4 3.2 -5.5 0.4 -5.5 -2.7 C-5.5 -5.8 -2.7 -8 -0.9 -5.2 C0.4 -3.9 0.9 -5.8 2.4 -6.2 C4.9 -6.2 6.6 -3.1 4.9 0 C3.5 2.7 1.4 4.5 0 4.5 Z" fill="url(#petalGrad)"/>
+    </g>
+
+    <!-- Reusable Kumiko diamond-star lattice cell (24x24) -->
+    <g id="kumikoCell">
+      <rect x="0" y="0" width="24" height="24" fill="none" stroke="#2a1c2e" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="24" y2="24" stroke="#2a1c2e" stroke-width="0.9"/>
+      <line x1="24" y1="0" x2="0" y2="24" stroke="#2a1c2e" stroke-width="0.9"/>
+      <line x1="12" y1="0" x2="12" y2="24" stroke="#2a1c2e" stroke-width="0.8"/>
+      <line x1="0" y1="12" x2="24" y2="12" stroke="#2a1c2e" stroke-width="0.8"/>
+      <polygon points="12,3 21,12 12,21 3,12" fill="none" stroke="#2a1c2e" stroke-width="0.85"/>
+    </g>
+
+    <!-- Reusable Shoji Side Panel (72x152) -->
+    <g id="shojiPanel">
+      <rect x="0" y="0" width="72" height="152" fill="#181124"/>
+      <!-- Warm lit paper backing -->
+      <rect x="6" y="6" width="60" height="140" rx="2" fill="url(#shojiPaperGlow)"/>
+      <!-- Top Kumiko band (y=6..30) -->
+      <use href="#kumikoCell" x="6" y="6"/>
+      <use href="#kumikoCell" x="30" y="6"/>
+      <use href="#kumikoCell" x="54" y="6" clip-path="inset(0 12 0 0)"/>
+      <!-- Middle vertical shoji muntins (y=30..122) -->
+      <line x1="26" y1="30" x2="26" y2="122" stroke="#2a1c2e" stroke-width="1.4"/>
+      <line x1="46" y1="30" x2="46" y2="122" stroke="#2a1c2e" stroke-width="1.4"/>
+      <line x1="6" y1="60" x2="66" y2="60" stroke="#2a1c2e" stroke-width="1.2"/>
+      <line x1="6" y1="92" x2="66" y2="92" stroke="#2a1c2e" stroke-width="1.2"/>
+      <!-- Bottom Kumiko band (y=122..146) -->
+      <use href="#kumikoCell" x="6" y="122"/>
+      <use href="#kumikoCell" x="30" y="122"/>
+      <use href="#kumikoCell" x="54" y="122" clip-path="inset(0 12 0 0)"/>
+      <!-- Outer cedar wood frame -->
+      <rect x="0" y="0" width="6" height="152" fill="#1f1526"/>
+      <rect x="66" y="0" width="6" height="152" fill="#1f1526"/>
+      <rect x="6" y="0" width="60" height="6" fill="#1f1526"/>
+      <rect x="6" y="146" width="60" height="6" fill="#1f1526"/>
+      <line x1="71.5" y1="0" x2="71.5" y2="152" stroke="#e7cbf7" stroke-opacity="0.22" stroke-width="1"/>
+    </g>
+
+    <style>
+      .header-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 11.5px;
+        font-weight: 600;
+        letter-spacing: 2.8px;
+        fill: #f6e2ef;
+      }
+      .dock-label {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 10.5px;
+        font-weight: 500;
+        letter-spacing: 0.4px;
+        fill: #fff4f8;
+        text-anchor: middle;
+        opacity: 0.92;
+      }
+      /* Seamless circular right-to-left loop: 12 items * 98px = 1176px */
+      .dock-track {
+        animation: dockGlide 26s linear infinite;
+      }
+      @keyframes dockGlide {
+        0%   { transform: translateX(0px); }
+        100% { transform: translateX(-1176px); }
+      }
+      .petal-a { animation: petalA 10s linear infinite; }
+      .petal-b { animation: petalB 12.5s linear infinite; }
+      @keyframes petalA {
+        0%   { transform: translate(0px, -8px) rotate(0deg); opacity: 0; }
+        15%  { opacity: 0.85; }
+        85%  { opacity: 0.72; }
+        100% { transform: translate(-95px, 160px) rotate(-200deg); opacity: 0; }
+      }
+      @keyframes petalB {
+        0%   { transform: translate(0px, -8px) rotate(25deg); opacity: 0; }
+        15%  { opacity: 0.75; }
+        85%  { opacity: 0.65; }
+        100% { transform: translate(-120px, 160px) rotate(175deg); opacity: 0; }
+      }
+      .ff-float { animation: ffFloat 6s ease-in-out infinite; }
+      .ff-pulse { animation: ffPulse 2.8s ease-in-out infinite; }
+      @keyframes ffFloat { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(-6px, -4px); } }
+      @keyframes ffPulse { 0%, 100% { opacity: 0.32; } 50% { opacity: 0.92; } }
+      .shoji-breathe { animation: shojiBreathe 5.2s ease-in-out infinite; }
+      @keyframes shojiBreathe { 0%, 100% { opacity: 0.88; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#stripFrame)">
+    <!-- Twilight backdrop + center sakura-gold spotlight -->
+    <rect width="1024" height="152" fill="url(#twilightBg)"/>
+    <rect width="1024" height="152" fill="url(#centerSpotlight)"/>
+
+    <!-- Clean uppercase header -->
+    <text x="96" y="29" class="header-text">TECH STACK</text>
+
+    <!-- Frosted glass dock shelf -->
+    <rect x="88" y="48" width="848" height="84" rx="12" fill="url(#dockGlass)" stroke="url(#dockRim)" stroke-width="1"/>
+    <line x1="120" y1="132" x2="904" y2="132" stroke="url(#dockRim)" stroke-width="1.2" opacity="0.8"/>
+
+    <!-- Seamless circular right-to-left tech icons -->
+    <g mask="url(#dockFade)">
+      <g class="dock-track">
+
+        <g transform="translate(0, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <path d="M-1,-14 C-7.5,-14 -7,-11 -7,-11 L-7,-7.5 L0,-7.5 L0,-6.2 L-10.2,-6.2 C-10.2,-6.2 -15,-6.8 -15,0 C-15,6.8 -10.8,6.5 -10.8,6.5 L-8,6.5 L-8,3 C-8,3 -8.2,-1.2 -3.8,-1.2 L3.4,-1.2 C3.4,-1.2 7.2,-1.1 7.2,-4.9 L7.2,-10.5 C7.2,-10.5 7.8,-14 -1,-14 Z M-3.6,-11.7 A1.2,1.2 0 1,1 -3.6,-9.3 A1.2,1.2 0 1,1 -3.6,-11.7 Z" fill="#4B8BBE"/>
+        <path d="M1,14 C7.5,14 7,11 7,11 L7,7.5 L0,7.5 L0,6.2 L10.2,6.2 C10.2,6.2 15,6.8 15,0 C15,-6.8 10.8,-6.5 10.8,-6.5 L8,-6.5 L8,-3 C8,-3 8.2,1.2 3.8,1.2 L-3.4,1.2 C-3.4,1.2 -7.2,1.1 -7.2,4.9 L-7.2,10.5 C-7.2,10.5 -7.8,14 1,14 Z M3.6,11.7 A1.2,1.2 0 1,1 3.6,9.3 A1.2,1.2 0 1,1 3.6,11.7 Z" fill="#FFD43B"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">Python</text>
+        </g>
+
+        <g transform="translate(98, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <polygon points="0,-14 12.1,-7 12.1,7 0,14 -12.1,7 -12.1,-7" fill="#00599C"/>
+        <polygon points="0,-14 12.1,-7 12.1,7 0,14" fill="#004482" opacity="0.5"/>
+        <path d="M5.2,-3.2 A6.2,6.2 0 1,0 5.2,3.2 L2.5,1.6 A3.2,3.2 0 1,1 2.5,-1.6 Z" fill="#ffffff"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">C</text>
+        </g>
+
+        <g transform="translate(196, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <polygon points="0,-14 12.1,-7 12.1,7 0,14 -12.1,7 -12.1,-7" fill="#00599C"/>
+        <polygon points="0,-14 12.1,-7 12.1,7 0,14" fill="#004482" opacity="0.5"/>
+        <path d="M2.2,-3.2 A6,6 0 1,0 2.2,3.2 L-0.3,1.6 A3,3 0 1,1 -0.3,-1.6 Z" fill="#ffffff" transform="translate(-2.2,0)"/>
+        <path d="M3.2,-1.5 h3 v1 h-3 z M4.2,-2.5 h1 v3 h-1 z" fill="#ffffff"/>
+        <path d="M7.2,-1.5 h3 v1 h-3 z M8.2,-2.5 h1 v3 h-1 z" fill="#ffffff"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">C++</text>
+        </g>
+
+        <g transform="translate(294, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <path d="M7.8,-6.4 A10.5,10.5 0 1,1 -7.4,-6.4 L0,-14 L2.2,-11.8 L-5.2,-4.4 A7.5,7.5 0 1,0 5.6,-4.2 Z" fill="#EE4C2C"/>
+        <circle cx="4.5" cy="-8.5" r="2" fill="#EE4C2C"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">PyTorch</text>
+        </g>
+
+        <g transform="translate(392, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <polygon points="0,-14 12,-7.5 0,-1 -12,-7.5" fill="#4DABCF"/>
+        <polygon points="-12,-7.5 0,-1 0,13.5 -12,7" fill="#4D77CF"/>
+        <polygon points="12,-7.5 0,-1 0,13.5 12,7" fill="#3253A8"/>
+        <path d="M-8,-4.5 L-8,4 L-4,6 L-4,-2.5 M-8,-4.5 L-4,6" stroke="#ffffff" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">NumPy</text>
+        </g>
+
+        <g transform="translate(490, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <rect x="-8" y="-12" width="3.5" height="10" rx="1" fill="#e7cbf7"/>
+        <rect x="-8" y="2" width="3.5" height="10" rx="1" fill="#e7cbf7"/>
+        <rect x="-8" y="-1" width="3.5" height="2" rx="0.5" fill="#FFCA00"/>
+        <rect x="-1.5" y="-13" width="3.5" height="26" rx="1" fill="#e7cbf7"/>
+        <rect x="5" y="-12" width="3.5" height="10" rx="1" fill="#e7cbf7"/>
+        <rect x="5" y="2" width="3.5" height="10" rx="1" fill="#e7cbf7"/>
+        <rect x="5" y="-1" width="3.5" height="2" rx="0.5" fill="#E70488"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">Pandas</text>
+        </g>
+
+        <g transform="translate(588, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <circle cx="0" cy="0" r="13" fill="#0054A6"/>
+        <path d="M-8.5,6.5 C-3,9 3,7 3,2.5 C3,-1.5 -4,-1.5 -4,-5.5 C-4,-9 2.5,-10 7.5,-6.5" stroke="#ffffff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <circle cx="8.2" cy="-6.2" r="2" fill="#4DABCF"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">SciPy</text>
+        </g>
+
+        <g transform="translate(686, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <circle cx="0" cy="0" r="13" fill="#e7cbf7" fill-opacity="0.16" stroke="#c3b4ec" stroke-width="1.1"/>
+        <circle cx="0" cy="0" r="8.5" fill="none" stroke="#c3b4ec" stroke-width="0.7" stroke-opacity="0.5"/>
+        <path d="M0,0 L0,-11 A11,11 0 0,1 9.5,-5.5 Z" fill="#ff7f0e" opacity="0.9"/>
+        <path d="M0,0 L9.5,-5.5 A11,11 0 0,1 8,7.5 Z" fill="#2ca02c" opacity="0.85"/>
+        <path d="M0,0 L-9,6 A11,11 0 0,1 -5,-9.8 Z" fill="#4DABCF" opacity="0.9"/>
+        <path d="M0,0 L3,10.5 A11,11 0 0,1 -7,8.5 Z" fill="#e35450" opacity="0.85"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">Matplotlib</text>
+        </g>
+
+        <g transform="translate(784, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <circle cx="0" cy="0" r="13" fill="#2b3a67"/>
+        <path d="M-12,2 Q-6,-4 0,1 T12,0 L12,12 L-12,12 Z" fill="#64b5cd" opacity="0.85"/>
+        <path d="M-12,5 Q-5,-1 2,4 T12,3 L12,12 L-12,12 Z" fill="#4c72b0" opacity="0.9"/>
+        <path d="M-10,-4 Q-4,-9 2,-4 T11,-5" stroke="#f6e2ef" stroke-width="1.6" fill="none" stroke-linecap="round" opacity="0.9"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">Seaborn</text>
+        </g>
+
+        <g transform="translate(882, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <rect x="-10" y="-10" width="20" height="20" rx="3.2" transform="rotate(45)" fill="#F05032"/>
+        <line x1="-2" y1="-8" x2="-2" y2="7" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="-2" y1="-2" x2="4.5" y2="4.5" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/>
+        <circle cx="-2" cy="-5" r="2.2" fill="#ffffff"/>
+        <circle cx="-2" cy="5.5" r="2.2" fill="#ffffff"/>
+        <circle cx="4.5" cy="4.5" r="2.2" fill="#ffffff"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">Git</text>
+        </g>
+
+        <g transform="translate(980, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <path fill="#f6e2ef" fill-rule="evenodd" clip-rule="evenodd" d="M0,-13.5 C-7.4,-13.5 -13.5,-7.4 -13.5,0 C-13.5,6 -9.6,11 -4.3,12.8 C-3.6,12.9 -3.4,12.5 -3.4,12.1 C-3.4,11.8 -3.4,10.9 -3.4,9.8 C-7.2,10.6 -8,8 -8,8 C-8.6,6.4 -9.5,6 -9.5,6 C-10.7,5.2 -9.4,5.2 -9.4,5.2 C-8,5.3 -7.3,6.6 -7.3,6.6 C-6.1,8.7 -4.1,8.1 -3.3,7.7 C-3.2,6.8 -2.8,6.2 -2.4,5.9 C-5.4,5.5 -8.6,4.4 -8.6,-0.8 C-8.6,-2.3 -8,-3.5 -7.2,-4.4 C-7.3,-4.8 -7.8,-6.2 -7,-8.1 C-7,-8.1 -5.9,-8.5 -3.4,-6.8 C-2.3,-7.1 -1.2,-7.2 0,-7.2 C1.2,-7.2 2.3,-7.1 3.4,-6.8 C5.9,-8.5 7,-8.1 7,-8.1 C7.8,-6.2 7.3,-4.8 7.2,-4.4 C8,-3.5 8.6,-2.3 8.6,-0.8 C8.6,4.4 5.4,5.5 2.4,5.9 C2.9,6.3 3.3,7.1 3.3,8.4 C3.3,10.2 3.3,11.6 3.3,12.1 C3.3,12.5 3.6,12.9 4.3,12.8 C9.6,11 13.5,6 13.5,0 C13.5,-7.4 7.4,-13.5 0,-13.5 Z"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">GitHub</text>
+        </g>
+
+        <g transform="translate(1078, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <polygon points="-10.5,-12.5 10.5,-12.5 8.6,9.5 0,12.5 -8.6,9.5" fill="#E34F26"/>
+        <polygon points="0,-10.5 8.4,-10.5 6.9,7.9 0,10.3" fill="#EF652A"/>
+        <path d="M-5.8,-6.5 H5.8 L5.4,-3.2 H-2.4 L-2.1,0 H5.1 L4.4,6.2 L0,7.6 L-4.4,6.2 L-4.7,2.8 H-1.5 L-1.3,4.3 L0,4.8 L1.4,4.3 L1.6,2.2 H-5 Z" fill="#ffffff"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">HTML</text>
+        </g>
+
+        <g transform="translate(1176, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <path d="M-1,-14 C-7.5,-14 -7,-11 -7,-11 L-7,-7.5 L0,-7.5 L0,-6.2 L-10.2,-6.2 C-10.2,-6.2 -15,-6.8 -15,0 C-15,6.8 -10.8,6.5 -10.8,6.5 L-8,6.5 L-8,3 C-8,3 -8.2,-1.2 -3.8,-1.2 L3.4,-1.2 C3.4,-1.2 7.2,-1.1 7.2,-4.9 L7.2,-10.5 C7.2,-10.5 7.8,-14 -1,-14 Z M-3.6,-11.7 A1.2,1.2 0 1,1 -3.6,-9.3 A1.2,1.2 0 1,1 -3.6,-11.7 Z" fill="#4B8BBE"/>
+        <path d="M1,14 C7.5,14 7,11 7,11 L7,7.5 L0,7.5 L0,6.2 L10.2,6.2 C10.2,6.2 15,6.8 15,0 C15,-6.8 10.8,-6.5 10.8,-6.5 L8,-6.5 L8,-3 C8,-3 8.2,1.2 3.8,1.2 L-3.4,1.2 C-3.4,1.2 -7.2,1.1 -7.2,4.9 L-7.2,10.5 C-7.2,10.5 -7.8,14 1,14 Z M3.6,11.7 A1.2,1.2 0 1,1 3.6,9.3 A1.2,1.2 0 1,1 3.6,11.7 Z" fill="#FFD43B"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">Python</text>
+        </g>
+
+        <g transform="translate(1274, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <polygon points="0,-14 12.1,-7 12.1,7 0,14 -12.1,7 -12.1,-7" fill="#00599C"/>
+        <polygon points="0,-14 12.1,-7 12.1,7 0,14" fill="#004482" opacity="0.5"/>
+        <path d="M5.2,-3.2 A6.2,6.2 0 1,0 5.2,3.2 L2.5,1.6 A3.2,3.2 0 1,1 2.5,-1.6 Z" fill="#ffffff"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">C</text>
+        </g>
+
+        <g transform="translate(1372, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <polygon points="0,-14 12.1,-7 12.1,7 0,14 -12.1,7 -12.1,-7" fill="#00599C"/>
+        <polygon points="0,-14 12.1,-7 12.1,7 0,14" fill="#004482" opacity="0.5"/>
+        <path d="M2.2,-3.2 A6,6 0 1,0 2.2,3.2 L-0.3,1.6 A3,3 0 1,1 -0.3,-1.6 Z" fill="#ffffff" transform="translate(-2.2,0)"/>
+        <path d="M3.2,-1.5 h3 v1 h-3 z M4.2,-2.5 h1 v3 h-1 z" fill="#ffffff"/>
+        <path d="M7.2,-1.5 h3 v1 h-3 z M8.2,-2.5 h1 v3 h-1 z" fill="#ffffff"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">C++</text>
+        </g>
+
+        <g transform="translate(1470, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <path d="M7.8,-6.4 A10.5,10.5 0 1,1 -7.4,-6.4 L0,-14 L2.2,-11.8 L-5.2,-4.4 A7.5,7.5 0 1,0 5.6,-4.2 Z" fill="#EE4C2C"/>
+        <circle cx="4.5" cy="-8.5" r="2" fill="#EE4C2C"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">PyTorch</text>
+        </g>
+
+        <g transform="translate(1568, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <polygon points="0,-14 12,-7.5 0,-1 -12,-7.5" fill="#4DABCF"/>
+        <polygon points="-12,-7.5 0,-1 0,13.5 -12,7" fill="#4D77CF"/>
+        <polygon points="12,-7.5 0,-1 0,13.5 12,7" fill="#3253A8"/>
+        <path d="M-8,-4.5 L-8,4 L-4,6 L-4,-2.5 M-8,-4.5 L-4,6" stroke="#ffffff" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">NumPy</text>
+        </g>
+
+        <g transform="translate(1666, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <rect x="-8" y="-12" width="3.5" height="10" rx="1" fill="#e7cbf7"/>
+        <rect x="-8" y="2" width="3.5" height="10" rx="1" fill="#e7cbf7"/>
+        <rect x="-8" y="-1" width="3.5" height="2" rx="0.5" fill="#FFCA00"/>
+        <rect x="-1.5" y="-13" width="3.5" height="26" rx="1" fill="#e7cbf7"/>
+        <rect x="5" y="-12" width="3.5" height="10" rx="1" fill="#e7cbf7"/>
+        <rect x="5" y="2" width="3.5" height="10" rx="1" fill="#e7cbf7"/>
+        <rect x="5" y="-1" width="3.5" height="2" rx="0.5" fill="#E70488"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">Pandas</text>
+        </g>
+
+        <g transform="translate(1764, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <circle cx="0" cy="0" r="13" fill="#0054A6"/>
+        <path d="M-8.5,6.5 C-3,9 3,7 3,2.5 C3,-1.5 -4,-1.5 -4,-5.5 C-4,-9 2.5,-10 7.5,-6.5" stroke="#ffffff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <circle cx="8.2" cy="-6.2" r="2" fill="#4DABCF"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">SciPy</text>
+        </g>
+
+        <g transform="translate(1862, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <circle cx="0" cy="0" r="13" fill="#e7cbf7" fill-opacity="0.16" stroke="#c3b4ec" stroke-width="1.1"/>
+        <circle cx="0" cy="0" r="8.5" fill="none" stroke="#c3b4ec" stroke-width="0.7" stroke-opacity="0.5"/>
+        <path d="M0,0 L0,-11 A11,11 0 0,1 9.5,-5.5 Z" fill="#ff7f0e" opacity="0.9"/>
+        <path d="M0,0 L9.5,-5.5 A11,11 0 0,1 8,7.5 Z" fill="#2ca02c" opacity="0.85"/>
+        <path d="M0,0 L-9,6 A11,11 0 0,1 -5,-9.8 Z" fill="#4DABCF" opacity="0.9"/>
+        <path d="M0,0 L3,10.5 A11,11 0 0,1 -7,8.5 Z" fill="#e35450" opacity="0.85"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">Matplotlib</text>
+        </g>
+
+        <g transform="translate(1960, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <circle cx="0" cy="0" r="13" fill="#2b3a67"/>
+        <path d="M-12,2 Q-6,-4 0,1 T12,0 L12,12 L-12,12 Z" fill="#64b5cd" opacity="0.85"/>
+        <path d="M-12,5 Q-5,-1 2,4 T12,3 L12,12 L-12,12 Z" fill="#4c72b0" opacity="0.9"/>
+        <path d="M-10,-4 Q-4,-9 2,-4 T11,-5" stroke="#f6e2ef" stroke-width="1.6" fill="none" stroke-linecap="round" opacity="0.9"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">Seaborn</text>
+        </g>
+
+        <g transform="translate(2058, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <rect x="-10" y="-10" width="20" height="20" rx="3.2" transform="rotate(45)" fill="#F05032"/>
+        <line x1="-2" y1="-8" x2="-2" y2="7" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="-2" y1="-2" x2="4.5" y2="4.5" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/>
+        <circle cx="-2" cy="-5" r="2.2" fill="#ffffff"/>
+        <circle cx="-2" cy="5.5" r="2.2" fill="#ffffff"/>
+        <circle cx="4.5" cy="4.5" r="2.2" fill="#ffffff"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">Git</text>
+        </g>
+
+        <g transform="translate(2156, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <path fill="#f6e2ef" fill-rule="evenodd" clip-rule="evenodd" d="M0,-13.5 C-7.4,-13.5 -13.5,-7.4 -13.5,0 C-13.5,6 -9.6,11 -4.3,12.8 C-3.6,12.9 -3.4,12.5 -3.4,12.1 C-3.4,11.8 -3.4,10.9 -3.4,9.8 C-7.2,10.6 -8,8 -8,8 C-8.6,6.4 -9.5,6 -9.5,6 C-10.7,5.2 -9.4,5.2 -9.4,5.2 C-8,5.3 -7.3,6.6 -7.3,6.6 C-6.1,8.7 -4.1,8.1 -3.3,7.7 C-3.2,6.8 -2.8,6.2 -2.4,5.9 C-5.4,5.5 -8.6,4.4 -8.6,-0.8 C-8.6,-2.3 -8,-3.5 -7.2,-4.4 C-7.3,-4.8 -7.8,-6.2 -7,-8.1 C-7,-8.1 -5.9,-8.5 -3.4,-6.8 C-2.3,-7.1 -1.2,-7.2 0,-7.2 C1.2,-7.2 2.3,-7.1 3.4,-6.8 C5.9,-8.5 7,-8.1 7,-8.1 C7.8,-6.2 7.3,-4.8 7.2,-4.4 C8,-3.5 8.6,-2.3 8.6,-0.8 C8.6,4.4 5.4,5.5 2.4,5.9 C2.9,6.3 3.3,7.1 3.3,8.4 C3.3,10.2 3.3,11.6 3.3,12.1 C3.3,12.5 3.6,12.9 4.3,12.8 C9.6,11 13.5,6 13.5,0 C13.5,-7.4 7.4,-13.5 0,-13.5 Z"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">GitHub</text>
+        </g>
+
+        <g transform="translate(2254, 54)">
+          
+      <g transform="translate(49, 32) scale(1.08)">
+        <polygon points="-10.5,-12.5 10.5,-12.5 8.6,9.5 0,12.5 -8.6,9.5" fill="#E34F26"/>
+        <polygon points="0,-10.5 8.4,-10.5 6.9,7.9 0,10.3" fill="#EF652A"/>
+        <path d="M-5.8,-6.5 H5.8 L5.4,-3.2 H-2.4 L-2.1,0 H5.1 L4.4,6.2 L0,7.6 L-4.4,6.2 L-4.7,2.8 H-1.5 L-1.3,4.3 L0,4.8 L1.4,4.3 L1.6,2.2 H-5 Z" fill="#ffffff"/>
+      </g>
+    
+          <text x="49" y="64" class="dock-label">HTML</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Drifting sakura petals & fireflies -->
+    <g transform="translate(240, 2)"><g class="petal-a" style="animation-delay:-1.5s"><use href="#sakuraPetal" transform="scale(0.8)"/></g></g>
+    <g transform="translate(560, 4)"><g class="petal-b" style="animation-delay:-5.1s"><use href="#sakuraPetal" transform="scale(0.75)"/></g></g>
+    <g transform="translate(830, 2)"><g class="petal-a" style="animation-delay:-8.2s"><use href="#sakuraPetal" transform="scale(0.82)"/></g></g>
+
+    <g transform="translate(175, 42)"><g class="ff-float" style="animation-delay:-0.9s"><circle class="ff-pulse" cx="0" cy="0" r="5" fill="url(#ffGlow)"/></g></g>
+    <g transform="translate(490, 32)"><g class="ff-float" style="animation-delay:-2.4s"><circle class="ff-pulse" style="animation-delay:-1.1s" cx="0" cy="0" r="5.5" fill="url(#ffGlow)"/></g></g>
+    <g transform="translate(795, 38)"><g class="ff-float" style="animation-delay:-3.8s"><circle class="ff-pulse" style="animation-delay:-0.5s" cx="0" cy="0" r="4.8" fill="url(#ffGlow)"/></g></g>
+
+    <!-- Left and Right Kumiko Shoji Side Panels -->
+    <g class="shoji-breathe">
+      <use href="#shojiPanel" x="0" y="0"/>
+      <g transform="translate(1024, 0) scale(-1, 1)">
+        <use href="#shojiPanel" x="0" y="0"/>
+      </g>
+    </g>
+  </g>
+</svg>
