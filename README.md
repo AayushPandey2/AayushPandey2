@@ -2,7 +2,7 @@
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 
 <p align="center">
-  <img src="./assets/demon_slayer_banner.svg" alt="AAYUSH PANDEY — FULL STACK - GENAI - OPEN SOURCE" width="100%" />
+  <img src="./assets/sakura.svg" alt="AAYUSH PANDEY — FULL STACK - GENAI - OPEN SOURCE" width="100%" />
 </p>
 
 <h3 align="center">Understanding Intelligence. Engineering Possibilities.</h3>
