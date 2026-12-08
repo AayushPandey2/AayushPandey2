@@ -5,54 +5,10 @@
   <img src="./assets/sakura.svg" alt="AAYUSH PANDEY — FULL STACK - GENAI - OPEN SOURCE" width="100%" />
 </p>
 
-<h3 align="center">Understanding Intelligence. Engineering Possibilities.</h3>
-
-<p align="center">
-Computer Science undergraduate exploring the intersection of mathematics,<br>
-computation and artificial intelligence.
-</p>
-
-<!-- ═══════════════════ ABOUT ═══════════════════ -->
-
-## `01` — About Me
-
-I'm an AI, ML and Generative AI enthusiast with a curiosity for understanding how intelligent systems work beyond their abstractions.
-
-My approach to learning revolves around understanding mathematical foundations, implementing algorithms, experimenting with architectures and transforming ideas into practical applications.
-
-- **Currently learning:** Machine Learning, Deep Learning and their mathematical foundations.
-- **Building:** AI-powered applications, agent skills and open-source tools.
-- **Exploring:** Language models, neural architectures and intelligent systems.
-- **Development environment:** Arch Linux.
-
-> *The objective is not merely to use intelligence, but to understand and engineer it.*
-
 <!-- ═══════════════════ TECH STACK ═══════════════════ -->
-
-## `02` — Tech Stack
-
-<table>
-<tr>
-<td><b>Programming</b></td>
-<td><img src="https://skillicons.dev/icons?i=python,c,cpp&theme=dark" height="36" alt="Python, C, C++"/></td>
-</tr>
-<tr>
-<td><b>Machine Learning</b></td>
-<td><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="36" alt="PyTorch"/></td>
-</tr>
-<tr>
-<td><b>Scientific Computing & Data</b></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="36" alt="NumPy" title="NumPy"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="36" alt="Pandas" title="Pandas"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scipy/scipy-original.svg" height="36" alt="SciPy" title="SciPy"/></td>
-</tr>
-<tr>
-<td><b>Data Visualization</b></td>
-<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="36" alt="Matplotlib" title="Matplotlib"/> &nbsp; <img src="https://seaborn.pydata.org/_static/logo-mark-lightbg.svg" height="36" alt="Seaborn" title="Seaborn"/></td>
-</tr>
-<tr>
-<td><b>Development & Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,html&theme=dark" height="36" alt="Git, GitHub, HTML"/></td>
-</tr>
-</table>
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="Tech Stack — Python, C, C++, PyTorch, NumPy, Pandas, SciPy, Matplotlib, Seaborn, Git, GitHub, HTML" width="100%" />
+</p>
 
 <!-- ═══════════════════ PROJECTS ═══════════════════ -->
 
