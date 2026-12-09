@@ -21,7 +21,5 @@
 <sub>CURIOSITY &nbsp; / &nbsp; KNOWLEDGE &nbsp; / &nbsp; CREATION</sub>
 
 <br>
-
 <img src="https://komarev.com/ghpvc/?username=AayushPandey2&style=flat-square&color=171717&label=Profile+Views" alt="Profile views"/>
-
 </div>
